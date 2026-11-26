@@ -1,0 +1,7 @@
+{
+  "health": 200,
+  "ready": 200,
+  "in_flight_status": 200,
+  "exit_code": 0,
+  "os_name": "posix"
+}

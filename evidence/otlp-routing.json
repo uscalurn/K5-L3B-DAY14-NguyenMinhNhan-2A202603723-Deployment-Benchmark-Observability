@@ -1,0 +1,37 @@
+{
+  "agent_otlp_endpoint": "http://jaeger:4318",
+  "jaeger_ports": {
+    "16686/tcp": [
+      {
+        "HostIp": "0.0.0.0",
+        "HostPort": "16686"
+      },
+      {
+        "HostIp": "::",
+        "HostPort": "16686"
+      }
+    ],
+    "4318/tcp": [
+      {
+        "HostIp": "0.0.0.0",
+        "HostPort": "14318"
+      },
+      {
+        "HostIp": "::",
+        "HostPort": "14318"
+      }
+    ]
+  },
+  "grafana_health": {
+    "database": "ok",
+    "version": "13.2.4",
+    "commit": "0e79aef9d91abf3bdadae9af15763029072fb45b"
+  },
+  "jaeger_services": {
+    "services": [
+      "observable-agent",
+      "jaeger"
+    ]
+  },
+  "agent_count": 3
+}

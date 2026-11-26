@@ -1,0 +1,11 @@
+HTTP/1.1 200 OK
+Server: nginx
+Date: Thu, 26 Nov 2026 11:29:25 GMT
+Content-Type: application/json
+Content-Length: 96
+Connection: keep-alive
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+
+{"status":"ok","uptime_seconds":87.9,"version":"2.0.0","timestamp":"2026-11-26T11:29:25.754476"}

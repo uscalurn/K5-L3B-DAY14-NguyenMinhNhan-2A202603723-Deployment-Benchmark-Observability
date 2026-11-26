@@ -1,0 +1,108 @@
+{
+  "p95_seconds": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {},
+          "value": [
+            1795693356.638,
+            "0.2957744680851063"
+          ]
+        }
+      ]
+    }
+  },
+  "avg_seconds": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {},
+          "value": [
+            1795693356.643,
+            "0.23571072322532108"
+          ]
+        }
+      ]
+    }
+  },
+  "rps_by_instance": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "instance": "172.20.0.4:8000"
+          },
+          "value": [
+            1795693356.669,
+            "20.436363636363637"
+          ]
+        },
+        {
+          "metric": {
+            "instance": "172.20.0.8:8000"
+          },
+          "value": [
+            1795693356.669,
+            "20.381818181818183"
+          ]
+        },
+        {
+          "metric": {
+            "instance": "172.20.0.9:8000"
+          },
+          "value": [
+            1795693356.669,
+            "20.509090909090908"
+          ]
+        }
+      ]
+    }
+  },
+  "error_rate": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {},
+          "value": [
+            1795693356.675,
+            "0.010080047435517343"
+          ]
+        }
+      ]
+    }
+  },
+  "tokens_per_second": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "type": "input"
+          },
+          "value": [
+            1795693356.68,
+            "4689.781818181818"
+          ]
+        },
+        {
+          "metric": {
+            "type": "output"
+          },
+          "value": [
+            1795693356.68,
+            "2445.290909090909"
+          ]
+        }
+      ]
+    }
+  }
+}

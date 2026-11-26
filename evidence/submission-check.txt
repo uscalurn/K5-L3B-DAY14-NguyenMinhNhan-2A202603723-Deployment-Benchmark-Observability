@@ -1,0 +1,49 @@
+PASS MISSION_ANSWERS.md
+PASS DEPLOYMENT.md
+PASS BENCHMARK_REPORT.md
+PASS FINAL_STATUS.md
+PASS Screenshot dashboard.png
+PASS Screenshot running.png
+PASS Screenshot test.png
+PASS Screenshot grafana-dashboard.png
+PASS Screenshot jaeger-slow-trace.png
+PASS Screenshot jaeger-error-trace.png
+PASS Screenshot prometheus-alert-firing.png
+PASS load_v2_c1.json workload
+PASS load_v2_c10.json workload
+PASS load_v2_c50.json workload
+PASS load_v2_c100.json workload
+PASS Slow-rate workload 0
+PASS Slow-rate workload 0.03
+PASS Slow-rate workload 0.1
+PASS eval_v1.json complete dataset
+PASS eval_v2.json complete dataset
+PASS eval_v2_fixed.json complete dataset
+PASS Fixed v2 gate
+PASS JSON copy eval_v1.json
+PASS JSON copy eval_v2.json
+PASS JSON copy eval_v2_fixed.json
+PASS JSON copy load_v2_c1.json
+PASS JSON copy load_v2_c10.json
+PASS JSON copy load_v2_c100.json
+PASS JSON copy load_v2_c50.json
+PASS JSON copy load_v2_slow_0.03.json
+PASS JSON copy load_v2_slow_0.1.json
+PASS JSON copy load_v2_slow_0.json
+PASS CSV copy scale_1_stats.csv
+PASS Locust requests 1
+PASS CSV copy scale_3_stats.csv
+PASS Locust requests 3
+PASS Scale replica count monitored
+PASS Production readiness full
+PASS Cloud four self-tests
+PASS Public repository
+PASS Two simultaneous firing alerts
+PASS Log matches slow trace
+PASS Log matches error trace
+PASS Grader and dataset unchanged
+PASS No secrets/dependency folders tracked or unignored
+PASS Submission Markdown local links
+PASS Dataset hash matches benchmark
+PASS No pending report placeholders
+Result: 48/48; missing evidence remains incomplete

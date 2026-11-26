@@ -1,0 +1,5 @@
+NAME                       IMAGE                   COMMAND                  SERVICE   CREATED              STATUS                        PORTS
+k5-day14-docker-agent-1    k5-day14-docker-agent   "uvicorn main:app --…"   agent     About a minute ago   Up About a minute (healthy)   8000/tcp
+k5-day14-docker-nginx-1    nginx:alpine            "/docker-entrypoint.…"   nginx     About a minute ago   Up About a minute             0.0.0.0:80->80/tcp, [::]:80->80/tcp, 0.0.0.0:443->443/tcp, [::]:443->443/tcp
+k5-day14-docker-qdrant-1   qdrant/qdrant:v1.9.0    "./entrypoint.sh"        qdrant    About a minute ago   Up About a minute (healthy)   6333-6334/tcp
+k5-day14-docker-redis-1    redis:7-alpine          "docker-entrypoint.s…"   redis     About a minute ago   Up About a minute (healthy)   6379/tcp

@@ -1,0 +1,242 @@
+docker :  Image k5-day14-observability-agent Building 
+At line:2 char:1
++ docker compose -p k5-day14-observability -f 06-lab-complete/benchmark ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Image k5-day14...agent Building :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+#1 [internal] load local bake definitions
+#1 reading from stdin 773B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 1.39kB 0.0s done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.11-slim
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 156B 0.0s done
+#4 DONE 0.0s
+
+#5 [builder 1/4] FROM docker.io/library/python:3.11-slim@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c
+#5 resolve docker.io/library/python:3.11-slim@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c 0.0s done
+#5 CACHED
+
+#6 [internal] load build context
+#6 transferring context: 27.65kB 0.0s done
+#6 DONE 0.0s
+
+#7 [builder 2/4] WORKDIR /build
+#7 DONE 0.1s
+
+#8 [builder 3/4] COPY requirements.txt .
+#8 DONE 0.1s
+
+#9 [builder 4/4] RUN pip install --no-cache-dir --user -r requirements.txt
+#9 2.992 Collecting fastapi==0.115.0 (from -r requirements.txt (line 1))
+#9 3.390   Downloading fastapi-0.115.0-py3-none-any.whl.metadata (27 kB)
+#9 3.532 Collecting uvicorn==0.30.0 (from uvicorn[standard]==0.30.0->-r requirements.txt (line 2))
+#9 3.592   Downloading uvicorn-0.30.0-py3-none-any.whl.metadata (6.3 kB)
+#9 3.992 Collecting pydantic==2.9.0 (from -r requirements.txt (line 3))
+#9 4.060   Downloading pydantic-2.9.0-py3-none-any.whl.metadata (146 kB)
+#9 4.203      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 146.9/146.9 kB 986.7 kB/s eta 0:00:00
+#9 4.315 Collecting prometheus-client==0.26.0 (from -r requirements.txt (line 4))
+#9 4.385   Downloading prometheus_client-0.26.0-py3-none-any.whl.metadata (2.1 kB)
+#9 4.491 Collecting opentelemetry-api==1.45.2 (from -r requirements.txt (line 7))
+#9 4.587   Downloading opentelemetry_api-1.45.2-py3-none-any.whl.metadata (1.4 kB)
+#9 4.702 Collecting opentelemetry-sdk==1.45.2 (from -r requirements.txt (line 8))
+#9 4.770   Downloading opentelemetry_sdk-1.45.2-py3-none-any.whl.metadata (1.6 kB)
+#9 4.861 Collecting opentelemetry-exporter-otlp-proto-http==1.45.2 (from -r requirements.txt (line 9))
+#9 4.927   Downloading opentelemetry_exporter_otlp_proto_http-1.45.2-py3-none-any.whl.metadata (3.0 kB)
+#9 5.041 Collecting opentelemetry-instrumentation-fastapi==0.66b2 (from -r requirements.txt (line 10))
+#9 5.130   Downloading opentelemetry_instrumentation_fastapi-0.66b2-py3-none-any.whl.metadata (2.2 kB)
+#9 5.295 Collecting starlette<0.39.0,>=0.37.2 (from fastapi==0.115.0->-r requirements.txt (line 1))
+#9 5.394   Downloading starlette-0.38.6-py3-none-any.whl.metadata (6.0 kB)
+#9 5.513 Collecting typing-extensions>=4.8.0 (from fastapi==0.115.0->-r requirements.txt (line 1))
+#9 5.580   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#9 5.738 Collecting click>=7.0 (from uvicorn==0.30.0->uvicorn[standard]==0.30.0->-r requirements.txt (line 2))
+#9 5.815   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#9 5.921 Collecting h11>=0.8 (from uvicorn==0.30.0->uvicorn[standard]==0.30.0->-r requirements.txt (line 2))
+#9 5.985   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#9 6.090 Collecting annotated-types>=0.4.0 (from pydantic==2.9.0->-r requirements.txt (line 3))
+#9 6.156   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#9 7.991 Collecting pydantic-core==2.23.2 (from pydantic==2.9.0->-r requirements.txt (line 3))
+#9 8.068   Downloading pydantic_core-2.23.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.6 kB)
+#9 8.196 Collecting tzdata (from pydantic==2.9.0->-r requirements.txt (line 3))
+#9 8.270   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+#9 8.400 Collecting opentelemetry-semantic-conventions==0.66b2 (from opentelemetry-sdk==1.45.2->-r requirements.txt (line 8))
+#9 8.472   Downloading opentelemetry_semantic_conventions-0.66b2-py3-none-any.whl.metadata (2.4 kB)
+#9 8.624 Collecting googleapis-common-protos~=1.52 (from opentelemetry-exporter-otlp-proto-http==1.45.2->-r requirements.txt (line 9))
+#9 8.705   Downloading googleapis_common_protos-1.76.0-py3-none-any.whl.metadata (8.5 kB)
+#9 8.794 Collecting opentelemetry-exporter-http-transport==0.66b2 (from opentelemetry-exporter-http-transport[requests]==0.66b2->opentelemetry-exporter-otlp-proto-http==1.45.2->-r requirements.txt (line 9))
+#9 8.861   Downloading opentelemetry_exporter_http_transport-0.66b2-py3-none-any.whl.metadata (2.3 kB)
+#9 8.950 Collecting opentelemetry-exporter-otlp-common==0.66b2 (from opentelemetry-exporter-otlp-proto-http==1.45.2->-r requirements.txt (line 9))
+#9 9.032   Downloading opentelemetry_exporter_otlp_common-0.66b2-py3-none-any.whl.metadata (1.9 kB)
+#9 9.123 Collecting opentelemetry-exporter-otlp-proto-common==1.45.2 (from opentelemetry-exporter-otlp-proto-http==1.45.2->-r requirements.txt (line 9))
+#9 9.204   Downloading opentelemetry_exporter_otlp_proto_common-1.45.2-py3-none-any.whl.metadata (1.8 kB)
+#9 9.317 Collecting opentelemetry-proto==1.45.2 (from opentelemetry-exporter-otlp-proto-http==1.45.2->-r requirements.txt (line 9))
+#9 9.390   Downloading opentelemetry_proto-1.45.2-py3-none-any.whl.metadata (2.3 kB)
+#9 9.548 Collecting requests~=2.7 (from opentelemetry-exporter-otlp-proto-http==1.45.2->-r requirements.txt (line 9))
+#9 9.639   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+#9 9.783 Collecting opentelemetry-instrumentation-asgi==0.66b2 (from opentelemetry-instrumentation-fastapi==0.66b2->-r requirements.txt (line 10))
+#9 9.855   Downloading opentelemetry_instrumentation_asgi-0.66b2-py3-none-any.whl.metadata (2.0 kB)
+#9 10.01 Collecting opentelemetry-instrumentation==0.66b2 (from opentelemetry-instrumentation-fastapi==0.66b2->-r requirements.txt (line 10))
+#9 10.07   Downloading opentelemetry_instrumentation-0.66b2-py3-none-any.whl.metadata (7.2 kB)
+#9 10.18 Collecting opentelemetry-util-http==0.66b2 (from opentelemetry-instrumentation-fastapi==0.66b2->-r requirements.txt (line 10))
+#9 10.27   Downloading opentelemetry_util_http-0.66b2-py3-none-any.whl.metadata (2.6 kB)
+#9 10.44 Collecting httptools>=0.5.0 (from uvicorn[standard]==0.30.0->-r requirements.txt (line 2))
+#9 10.52   Downloading httptools-0.9.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (3.5 kB)
+#9 10.61 Collecting python-dotenv>=0.13 (from uvicorn[standard]==0.30.0->-r requirements.txt (line 2))
+#9 10.66   Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+#9 10.85 Collecting pyyaml>=5.1 (from uvicorn[standard]==0.30.0->-r requirements.txt (line 2))
+#9 10.93   Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+#9 11.07 Collecting uvloop!=0.15.0,!=0.15.1,>=0.14.0 (from uvicorn[standard]==0.30.0->-r requirements.txt (line 2))
+#9 11.13   Downloading uvloop-0.23.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (5.1 kB)
+#9 11.35 Collecting watchfiles>=0.13 (from uvicorn[standard]==0.30.0->-r requirements.txt (line 2))
+#9 11.42   Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.9 kB)
+#9 11.89 Collecting websockets>=10.4 (from uvicorn[standard]==0.30.0->-r requirements.txt (line 2))
+#9 11.98   Downloading websockets-17.4-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.3 kB)
+#9 12.05 Requirement already satisfied: packaging>=18.0 in /usr/local/lib/python3.11/site-packages (from opentelemetry-instrumentation==0.66b2->opentelemetry-instrumentation-fastapi==0.66b2->-r requirements.txt (line 10)) (26.4)
+#9 12.85 Collecting wrapt<3.0.0,>=1.0.0 (from opentelemetry-instrumentation==0.66b2->opentelemetry-instrumentation-fastapi==0.66b2->-r requirements.txt (line 10))
+#9 12.94   Downloading wrapt-2.5.2-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (7.6 kB)
+#9 13.14 Collecting asgiref~=3.0 (from opentelemetry-instrumentation-asgi==0.66b2->opentelemetry-instrumentation-fastapi==0.66b2->-r requirements.txt (line 10))
+#9 13.23   Downloading asgiref-3.13.0-py3-none-any.whl.metadata (12 kB)
+#9 13.61 Collecting protobuf<8.0,>=5.0 (from opentelemetry-proto==1.45.2->opentelemetry-exporter-otlp-proto-http==1.45.2->-r requirements.txt (line 9))
+#9 13.68   Downloading protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl.metadata (595 bytes)
+#9 14.15 Collecting charset_normalizer<4,>=2 (from requests~=2.7->opentelemetry-exporter-otlp-proto-http==1.45.2->-r requirements.txt (line 9))
+#9 14.21   Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+#9 14.23      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43.3/43.3 kB 2.5 MB/s eta 0:00:00
+#9 14.35 Collecting idna<4,>=2.5 (from requests~=2.7->opentelemetry-exporter-otlp-proto-http==1.45.2->-r requirements.txt (line 9))
+#9 14.43   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+#9 14.59 Collecting urllib3<3,>=1.26 (from requests~=2.7->opentelemetry-exporter-otlp-proto-http==1.45.2->-r requirements.txt (line 9))
+#9 14.76   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+#9 14.88 Collecting certifi>=2023.5.7 (from requests~=2.7->opentelemetry-exporter-otlp-proto-http==1.45.2->-r requirements.txt (line 9))
+#9 14.95   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+#9 15.09 Collecting anyio<5,>=3.4.0 (from starlette<0.39.0,>=0.37.2->fastapi==0.115.0->-r requirements.txt (line 1))
+#9 15.15   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#9 15.43 Downloading fastapi-0.115.0-py3-none-any.whl (94 kB)
+#9 15.48    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 94.6/94.6 kB 1.9 MB/s eta 0:00:00
+#9 15.55 Downloading uvicorn-0.30.0-py3-none-any.whl (62 kB)
+#9 15.58    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.4/62.4 kB 1.9 MB/s eta 0:00:00
+#9 15.66 Downloading pydantic-2.9.0-py3-none-any.whl (434 kB)
+#9 15.89    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 434.3/434.3 kB 1.8 MB/s eta 0:00:00
+#9 15.98 Downloading prometheus_client-0.26.0-py3-none-any.whl (64 kB)
+#9 16.00    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 64.5/64.5 kB 4.5 MB/s eta 0:00:00
+#9 16.06 Downloading opentelemetry_api-1.45.2-py3-none-any.whl (60 kB)
+#9 16.08    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 60.3/60.3 kB 3.8 MB/s eta 0:00:00
+#9 16.15 Downloading opentelemetry_sdk-1.45.2-py3-none-any.whl (141 kB)
+#9 16.20    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 141.8/141.8 kB 2.8 MB/s eta 0:00:00
+#9 16.29 Downloading opentelemetry_exporter_otlp_proto_http-1.45.2-py3-none-any.whl (22 kB)
+#9 16.37 Downloading opentelemetry_instrumentation_fastapi-0.66b2-py3-none-any.whl (14 kB)
+#9 16.45 Downloading opentelemetry_exporter_http_transport-0.66b2-py3-none-any.whl (12 kB)
+#9 16.51 Downloading opentelemetry_exporter_otlp_common-0.66b2-py3-none-any.whl (12 kB)
+#9 16.60 Downloading opentelemetry_exporter_otlp_proto_common-1.45.2-py3-none-any.whl (15 kB)
+#9 16.70 Downloading opentelemetry_instrumentation-0.66b2-py3-none-any.whl (36 kB)
+#9 16.79 Downloading opentelemetry_instrumentation_asgi-0.66b2-py3-none-any.whl (15 kB)
+#9 16.85 Downloading opentelemetry_proto-1.45.2-py3-none-any.whl (72 kB)
+#9 16.89    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 72.5/72.5 kB 1.9 MB/s eta 0:00:00
+#9 16.96 Downloading opentelemetry_semantic_conventions-0.66b2-py3-none-any.whl (206 kB)
+#9 17.06    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 206.3/206.3 kB 2.2 MB/s eta 0:00:00
+#9 17.15 Downloading opentelemetry_util_http-0.66b2-py3-none-any.whl (8.4 kB)
+#9 17.21 Downloading pydantic_core-2.23.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.1 MB)
+#9 18.02    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 2.6 MB/s eta 0:00:00
+#9 18.11 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#9 18.19 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#9 18.23    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 126.2/126.2 kB 3.5 MB/s eta 0:00:00
+#9 18.30 Downloading googleapis_common_protos-1.76.0-py3-none-any.whl (307 kB)
+#9 18.38    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 307.7/307.7 kB 3.7 MB/s eta 0:00:00
+#9 18.45 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#9 18.53 Downloading httptools-0.9.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (499 kB)
+#9 18.64    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 499.1/499.1 kB 4.6 MB/s eta 0:00:00
+#9 18.68 Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+#9 18.73 Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (828 kB)
+#9 18.82    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 828.0/828.0 kB 8.6 MB/s eta 0:00:00
+#9 18.87 Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+#9 18.88    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 73.1/73.1 kB 25.3 MB/s eta 0:00:00
+#9 18.92 Downloading starlette-0.38.6-py3-none-any.whl (71 kB)
+#9 18.93    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 71.5/71.5 kB 21.6 MB/s eta 0:00:00
+#9 18.97 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#9 18.98    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.6/45.6 kB 88.9 MB/s eta 0:00:00
+#9 19.02 Downloading uvloop-0.23.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (4.0 MB)
+#9 19.38    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.0/4.0 MB 11.1 MB/s eta 0:00:00
+#9 19.43 Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (458 kB)
+#9 19.45    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 458.4/458.4 kB 17.6 MB/s eta 0:00:00
+#9 19.50 Downloading websockets-17.4-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (226 kB)
+#9 19.52    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 226.0/226.0 kB 15.9 MB/s eta 0:00:00
+#9 19.56 Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+#9 19.58    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 348.2/348.2 kB 15.9 MB/s eta 0:00:00
+#9 19.63 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#9 19.64    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.5/134.5 kB 15.7 MB/s eta 0:00:00
+#9 19.68 Downloading asgiref-3.13.0-py3-none-any.whl (27 kB)
+#9 19.73 Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+#9 19.74    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 127.9/127.9 kB 19.7 MB/s eta 0:00:00
+#9 19.78 Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+#9 19.80    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 263.4/263.4 kB 18.6 MB/s eta 0:00:00
+#9 19.85 Downloading idna-3.20-py3-none-any.whl (69 kB)
+#9 19.85    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 69.6/69.6 kB 19.8 MB/s eta 0:00:00
+#9 19.90 Downloading protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl (343 kB)
+#9 19.92    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 343.2/343.2 kB 15.2 MB/s eta 0:00:00
+#9 19.96 Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+#9 19.98    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 135.7/135.7 kB 16.2 MB/s eta 0:00:00
+#9 20.02 Downloading wrapt-2.5.2-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (240 kB)
+#9 20.04    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 240.3/240.3 kB 15.5 MB/s eta 0:00:00
+#9 20.35 Installing collected packages: wrapt, websockets, uvloop, urllib3, tzdata, typing-extensions, pyyaml, python-dotenv, protobuf, prometheus-client, opentelemetry-util-http, idna, httptools, h11, click, charset_normalizer, certifi, asgiref, annotated-types, uvicorn, requests, pydantic-core, opentelemetry-proto, opentelemetry-api, googleapis-common-protos, anyio, watchfiles, starlette, pydantic, opentelemetry-semantic-conventions, opentelemetry-exporter-otlp-proto-common, opentelemetry-exporter-http-transport, opentelemetry-sdk, opentelemetry-instrumentation, fastapi, opentelemetry-instrumentation-asgi, opentelemetry-exporter-otlp-common, opentelemetry-instrumentation-fastapi, opentelemetry-exporter-otlp-proto-http
+#9 20.55   WARNING: The script websockets is installed in '/root/.local/bin' which is not on PATH.
+#9 20.55   Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+#9 21.11   WARNING: The script dotenv is installed in '/root/.local/bin' which is not on PATH.
+#9 21.11   Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+#9 21.51   WARNING: The script idna is installed in '/root/.local/bin' which is not on PATH.
+#9 21.51   Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+#9 21.79   WARNING: The script normalizer is installed in '/root/.local/bin' which is not on PATH.
+#9 21.79   Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+#9 21.95   WARNING: The script uvicorn is installed in '/root/.local/bin' which is not on PATH.
+#9 21.95   Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+#9 22.52   WARNING: The script watchfiles is installed in '/root/.local/bin' which is not on PATH.
+#9 22.52   Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+#9 23.39   WARNING: The scripts opentelemetry-bootstrap and opentelemetry-instrument are installed in '/root/.local/bin' which is not on PATH.
+#9 23.39   Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+#9 23.49   WARNING: The script fastapi is installed in '/root/.local/bin' which is not on PATH.
+#9 23.49   Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+#9 23.92 Successfully installed annotated-types-0.8.0 anyio-4.16.0 asgiref-3.13.0 certifi-2026.11.20 charset_normalizer-3.5.3 click-8.5.1 fastapi-0.115.0 googleapis-common-protos-1.76.0 h11-0.16.0 httptools-0.9.0 idna-3.20 opentelemetry-api-1.45.2 opentelemetry-exporter-http-transport-0.66b2 opentelemetry-exporter-otlp-common-0.66b2 opentelemetry-exporter-otlp-proto-common-1.45.2 opentelemetry-exporter-otlp-proto-http-1.45.2 opentelemetry-instrumentation-0.66b2 opentelemetry-instrumentation-asgi-0.66b2 opentelemetry-instrumentation-fastapi-0.66b2 opentelemetry-proto-1.45.2 opentelemetry-sdk-1.45.2 opentelemetry-semantic-conventions-0.66b2 opentelemetry-util-http-0.66b2 prometheus-client-0.26.0 protobuf-7.36.2 pydantic-2.9.0 pydantic-core-2.23.2 python-dotenv-1.2.4 pyyaml-6.0.4 requests-2.34.2 starlette-0.38.6 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 uvicorn-0.30.0 uvloop-0.23.0 watchfiles-1.3.0 websockets-17.4 wrapt-2.5.2
+#9 23.92 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#9 24.31 
+#9 24.31 [notice] A new release of pip is available: 24.0 -> 26.3
+#9 24.31 [notice] To update, run: pip install --upgrade pip
+#9 DONE 25.4s
+
+#10 [runtime 2/7] RUN groupadd -r agent && useradd -r -g agent -d /app agent
+#10 CACHED
+
+#11 [runtime 3/7] WORKDIR /app
+#11 CACHED
+
+#12 [runtime 4/7] COPY --from=builder /root/.local /home/agent/.local
+#12 DONE 0.6s
+
+#13 [runtime 5/7] COPY app/ ./app/
+#13 DONE 0.1s
+
+#14 [runtime 6/7] COPY utils/ ./utils/
+#14 DONE 0.1s
+
+#15 [runtime 7/7] RUN chown -R agent:agent /app
+#15 DONE 0.3s
+
+#16 exporting to image
+#16 exporting layers
+#16 exporting layers 3.5s done
+#16 exporting manifest sha256:c5e9aa4e11268e8eb600f3d957aae5ec3314fbd3efd6f85e30b5aef115ca9cfd 0.0s done
+#16 exporting config sha256:8681ed7e543fd2694d20c499fbec8debd267546c418a2a364aeb505c825eb210 0.0s done
+#16 exporting attestation manifest sha256:2e3fd5f67af8435f285047474a66e8cb9bba2871a718cbeaf5636a776d52282a
+#16 exporting attestation manifest sha256:2e3fd5f67af8435f285047474a66e8cb9bba2871a718cbeaf5636a776d52282a 0.0s done
+#16 exporting manifest list sha256:69a61c3e1640a2a12f81aeaf05be41e3bed8e018f6bc89254bb108b0628abd67 0.0s done
+#16 naming to docker.io/library/k5-day14-observability-agent:latest done
+#16 unpacking to docker.io/library/k5-day14-observability-agent:latest
+#16 unpacking to docker.io/library/k5-day14-observability-agent:latest 1.7s done
+#16 DONE 5.5s
+
+#17 resolving provenance for metadata file
+#17 DONE 0.0s
+ Image k5-day14-observability-agent Built 

@@ -1,0 +1,20 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-8.3.3, pluggy-1.7.0 -- /opt/lab-venv/bin/python
+cachedir: .pytest_cache
+rootdir: /workspace/06-lab-complete
+plugins: anyio-4.16.0
+collecting ... collected 5 items
+
+tests/test_agent.py::test_rate_limit_is_atomic_and_shared_between_threads PASSED [ 20%]
+tests/test_agent.py::test_concurrent_cost_reservations_cannot_overspend PASSED [ 40%]
+tests/test_agent.py::test_auth_validation_errors_request_id_and_refund PASSED [ 60%]
+tests/test_agent.py::test_redis_failure_keeps_liveness_and_returns_safe_errors PASSED [ 80%]
+tests/test_agent.py::test_json_formatter_escapes_multiline_and_quotes PASSED [100%]
+
+=============================== warnings summary ===============================
+../../opt/lab-venv/lib/python3.11/site-packages/starlette/testclient.py:40
+  /opt/lab-venv/lib/python3.11/site-packages/starlette/testclient.py:40: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+========================= 5 passed, 1 warning in 1.67s =========================

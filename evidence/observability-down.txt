@@ -1,0 +1,40 @@
+docker :  Container k5-day14-observability-grafana-1 Stopping 
+At line:2 char:1
++ docker compose -p k5-day14-observability -f 06-lab-complete/benchmark ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Container k5-d...ana-1 Stopping :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Container k5-day14-observability-locust-1 Stopping 
+ Container k5-day14-observability-grafana-1 Stopped 
+ Container k5-day14-observability-grafana-1 Removing 
+ Container k5-day14-observability-grafana-1 Removed 
+ Container k5-day14-observability-prometheus-1 Stopping 
+ Container k5-day14-observability-locust-1 Stopped 
+ Container k5-day14-observability-locust-1 Removing 
+ Container k5-day14-observability-locust-1 Removed 
+ Container k5-day14-observability-nginx-1 Stopping 
+ Container k5-day14-observability-prometheus-1 Stopped 
+ Container k5-day14-observability-prometheus-1 Removing 
+ Container k5-day14-observability-prometheus-1 Removed 
+ Container k5-day14-observability-nginx-1 Stopped 
+ Container k5-day14-observability-nginx-1 Removing 
+ Container k5-day14-observability-nginx-1 Removed 
+ Container k5-day14-observability-agent-1 Stopping 
+ Container k5-day14-observability-agent-2 Stopping 
+ Container k5-day14-observability-agent-3 Stopping 
+ Container k5-day14-observability-agent-2 Stopped 
+ Container k5-day14-observability-agent-2 Removing 
+ Container k5-day14-observability-agent-2 Removed 
+ Container k5-day14-observability-agent-3 Stopped 
+ Container k5-day14-observability-agent-3 Removing 
+ Container k5-day14-observability-agent-3 Removed 
+ Container k5-day14-observability-agent-1 Stopped 
+ Container k5-day14-observability-agent-1 Removing 
+ Container k5-day14-observability-agent-1 Removed 
+ Container k5-day14-observability-jaeger-1 Stopping 
+ Container k5-day14-observability-jaeger-1 Stopped 
+ Container k5-day14-observability-jaeger-1 Removing 
+ Container k5-day14-observability-jaeger-1 Removed 
+ Network k5-day14-observability_obs_net Removing 
+ Network k5-day14-observability_obs_net Removed 

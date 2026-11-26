@@ -1,0 +1,33 @@
+
+/health
+HTTP/1.1 200 OK
+date: Thu, 26 Nov 2026 11:28:50 GMT
+server: uvicorn
+content-length: 129
+content-type: application/json
+
+{"status":"ok","uptime_seconds":0.2,"version":"1.0.0","environment":"development","timestamp":"2026-11-26T11:28:50.966427+00:00"}
+/ready
+HTTP/1.1 200 OK
+date: Thu, 26 Nov 2026 11:28:50 GMT
+server: uvicorn
+content-length: 14
+content-type: application/json
+
+{"ready":true}
+/ask
+HTTP/1.1 200 OK
+date: Thu, 26 Nov 2026 11:28:50 GMT
+server: uvicorn
+content-length: 167
+content-type: application/json
+
+{"question":"Hello","answer":"Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.","model":"gpt-4o-mini"}
+/ask
+HTTP/1.1 422 Unprocessable Entity
+date: Thu, 26 Nov 2026 11:28:50 GMT
+server: uvicorn
+content-length: 39
+content-type: application/json
+
+{"detail":"question field is required"}

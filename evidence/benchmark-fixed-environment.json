@@ -1,0 +1,14 @@
+{
+  "os_name": "posix",
+  "python": "3.11.18 (main, Nov 24 2026, 05:00:19) [GCC 14.2.0]",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "cpu_count": 12,
+  "phase": "fixed",
+  "dataset_sha256": "22e672344ef72779959f3cf480391cef247b2f8ce86415010ddea9b315e959ec",
+  "mock_sha256": "89e5d890dc69ab9aa02b8a005fc5d9994f1c14e4dfe6f0a269ad03e975b34d83",
+  "load_error_rate": 0.01,
+  "eval_error_rate": 0,
+  "default_slow_rate": 0.03,
+  "requests": 300,
+  "timestamp_utc": "2026-11-26T11:33:38Z"
+}

@@ -1,0 +1,32 @@
+python :  Container k5-day14-observability-jaeger-1 Running 
+At line:2 char:250
++ ... ONUTF8='1'; python scripts/run_scaling_benchmark.py > evidence/scalin ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Container k5-d...eger-1 Running :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Container k5-day14-observability-locust-1 Running 
+ Container k5-day14-observability-agent-1 Running 
+ Container k5-day14-observability-nginx-1 Running 
+ Container k5-day14-observability-prometheus-1 Running 
+ Container k5-day14-observability-grafana-1 Running 
+ Container k5-day14-observability-agent-2 Stopping 
+ Container k5-day14-observability-agent-2 Stopped 
+ Container k5-day14-observability-agent-2 Removing 
+ Container k5-day14-observability-agent-2 Removed 
+Scale 1 completed, Locust exit 1
+ Container k5-day14-observability-locust-1 Running 
+ Container k5-day14-observability-agent-1 Running 
+ Container k5-day14-observability-nginx-1 Running 
+ Container k5-day14-observability-prometheus-1 Running 
+ Container k5-day14-observability-grafana-1 Running 
+ Container k5-day14-observability-jaeger-1 Running 
+ Container k5-day14-observability-agent-3 Creating 
+ Container k5-day14-observability-agent-2 Creating 
+ Container k5-day14-observability-agent-2 Created 
+ Container k5-day14-observability-agent-3 Created 
+ Container k5-day14-observability-agent-2 Starting 
+ Container k5-day14-observability-agent-2 Started 
+ Container k5-day14-observability-agent-3 Starting 
+ Container k5-day14-observability-agent-3 Started 
+Scale 3 completed, Locust exit 1

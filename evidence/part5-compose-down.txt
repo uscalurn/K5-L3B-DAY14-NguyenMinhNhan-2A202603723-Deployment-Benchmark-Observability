@@ -1,0 +1,31 @@
+docker : time="2026-11-26T18:55:45+07:00" level=warning msg="D:\\vinuni\\Lab14\\K5-L3B-DAY14-NguyenMinhNhan-2A202603723
+-Deployment-Benchmark-Observability\\05-scaling-reliability\\production\\docker-compose.yml: the attribute `version` 
+is obsolete, it will be ignored, please remove it to avoid potential confusion"
+At line:2 char:549
++ ... TEXITCODE"; docker compose -p k5-day14-scaling -f 05-scaling-reliabil ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (time="2026-11-2...tial confusion":String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Container k5-day14-scaling-nginx-1 Stopping 
+ Container k5-day14-scaling-nginx-1 Stopped 
+ Container k5-day14-scaling-nginx-1 Removing 
+ Container k5-day14-scaling-nginx-1 Removed 
+ Container k5-day14-scaling-agent-1 Stopping 
+ Container k5-day14-scaling-agent-3 Stopping 
+ Container k5-day14-scaling-agent-2 Stopping 
+ Container k5-day14-scaling-agent-1 Stopped 
+ Container k5-day14-scaling-agent-1 Removing 
+ Container k5-day14-scaling-agent-1 Removed 
+ Container k5-day14-scaling-agent-3 Stopped 
+ Container k5-day14-scaling-agent-3 Removing 
+ Container k5-day14-scaling-agent-3 Removed 
+ Container k5-day14-scaling-agent-2 Stopped 
+ Container k5-day14-scaling-agent-2 Removing 
+ Container k5-day14-scaling-agent-2 Removed 
+ Container k5-day14-scaling-redis-1 Stopping 
+ Container k5-day14-scaling-redis-1 Stopped 
+ Container k5-day14-scaling-redis-1 Removing 
+ Container k5-day14-scaling-redis-1 Removed 
+ Network k5-day14-scaling_agent_net Removing 
+ Network k5-day14-scaling_agent_net Removed 

@@ -1,0 +1,20 @@
+docker : Traceback (most recent call last):
+At line:2 char:95
++ ... d.txt 2>&1; docker run --rm --name k5-day14-local-exercises -v "${PWD ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "/workspace/scripts/run_local_exercises.py", line 145, in <module>
+    main()
+  File "/workspace/scripts/run_local_exercises.py", line 90, in main
+    run("01-localhost-vs-production/production", "part1-production", {}, part1_prod)
+  File "/workspace/scripts/run_local_exercises.py", line 62, in run
+    proc.wait(15)
+  File "/usr/local/lib/python3.11/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/subprocess.py", line 2045, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['/opt/lab-venv/bin/python', '-m', 'uvicorn', 'app:app', '--host', '127.0.0.1', 
+'--port', '8000']' timed out after 15 seconds

@@ -1,0 +1,44 @@
+ M .gitignore
+ M 05-scaling-reliability/production/nginx.conf
+ M 06-lab-complete/.dockerignore
+ M 06-lab-complete/.env.example
+ M 06-lab-complete/Dockerfile
+ M 06-lab-complete/app/auth.py
+ M 06-lab-complete/app/config.py
+ M 06-lab-complete/app/cost_guard.py
+ M 06-lab-complete/app/main.py
+ M 06-lab-complete/app/rate_limiter.py
+ M 06-lab-complete/app/redis_client.py
+ M 06-lab-complete/benchmark-observability/develop/app.py
+ M 06-lab-complete/benchmark-observability/develop/utils/mock_llm.py
+ M 06-lab-complete/benchmark-observability/production/Dockerfile
+ M 06-lab-complete/benchmark-observability/production/docker-compose.yml
+ M 06-lab-complete/benchmark-observability/production/utils/mock_llm.py
+ M 06-lab-complete/docker-compose.yml
+ M 06-lab-complete/railway.toml
+ M 06-lab-complete/render.yaml
+ M README.md
+?? .github/
+?? 06-lab-complete/benchmark-observability/develop/reports/
+?? 06-lab-complete/benchmark-observability/production/benchmark-results/chaos_AB_exceptions.csv
+?? 06-lab-complete/benchmark-observability/production/benchmark-results/chaos_AB_failures.csv
+?? 06-lab-complete/benchmark-observability/production/benchmark-results/chaos_AB_stats.csv
+?? 06-lab-complete/benchmark-observability/production/benchmark-results/chaos_AB_stats_history.csv
+?? 06-lab-complete/benchmark-observability/production/benchmark-results/scale_1_exceptions.csv
+?? 06-lab-complete/benchmark-observability/production/benchmark-results/scale_1_failures.csv
+?? 06-lab-complete/benchmark-observability/production/benchmark-results/scale_1_stats.csv
+?? 06-lab-complete/benchmark-observability/production/benchmark-results/scale_1_stats_history.csv
+?? 06-lab-complete/benchmark-observability/production/benchmark-results/scale_3_exceptions.csv
+?? 06-lab-complete/benchmark-observability/production/benchmark-results/scale_3_failures.csv
+?? 06-lab-complete/benchmark-observability/production/benchmark-results/scale_3_stats.csv
+?? 06-lab-complete/benchmark-observability/production/benchmark-results/scale_3_stats_history.csv
+?? 06-lab-complete/tests/
+?? BENCHMARK_REPORT.md
+?? DEPLOYMENT.md
+?? FINAL_STATUS.md
+?? MISSION_ANSWERS.md
+?? benchmark-results/
+?? evidence/
+?? reports/
+?? screenshots/
+?? scripts/

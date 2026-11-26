@@ -1,0 +1,103 @@
+docker : time="2026-11-26T18:29:28+07:00" level=warning msg="D:\\vinuni\\Lab14\\K5-L3B-DAY14-NguyenMinhNhan-2A202603723
+-Deployment-Benchmark-Observability\\05-scaling-reliability\\production\\docker-compose.yml: the attribute `version` 
+is obsolete, it will be ignored, please remove it to avoid potential confusion"
+At line:2 char:505
++ ... n.txt 2>&1; docker compose -p k5-day14-scaling -f 05-scaling-reliabil ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (time="2026-11-2...tial confusion":String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Image k5-day14-scaling-agent Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 725B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 1.23kB 0.0s done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.11-slim
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [builder 1/5] FROM docker.io/library/python:3.11-slim@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c
+#5 resolve docker.io/library/python:3.11-slim@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c 0.0s done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 125B done
+#6 DONE 0.0s
+
+#7 [runtime 3/7] WORKDIR /app
+#7 CACHED
+
+#8 [builder 2/5] WORKDIR /app
+#8 CACHED
+
+#9 [builder 3/5] RUN apt-get update && apt-get install -y gcc libpq-dev     && rm -rf /var/lib/apt/lists/*
+#9 CACHED
+
+#10 [builder 4/5] COPY requirements.txt .
+#10 CACHED
+
+#11 [runtime 5/7] COPY app.py .
+#11 CACHED
+
+#12 [builder 5/5] RUN pip install --no-cache-dir --user -r requirements.txt
+#12 CACHED
+
+#13 [runtime 4/7] COPY --from=builder /root/.local /home/agent/.local
+#13 CACHED
+
+#14 [runtime 2/7] RUN groupadd -r agent && useradd -r -g agent -d /app agent
+#14 CACHED
+
+#15 [runtime 6/7] COPY utils/ ./utils/
+#15 CACHED
+
+#16 [runtime 7/7] RUN chown -R agent:agent /app
+#16 CACHED
+
+#17 exporting to image
+#17 exporting layers done
+#17 exporting manifest sha256:33613abaace31a272666a7a7382fdd3e45180b170e9a02b9d64449de0e8e947d done
+#17 exporting config sha256:44d2344fcf2fba45accdc98cb4ac2de4a29acf1d5aaf84dcb86ee99ce3d6dbbc done
+#17 exporting attestation manifest sha256:b399067a76473280467bba9651329db3d1a03db63c6e411ba4e5ac8110dab498
+#17 exporting attestation manifest sha256:b399067a76473280467bba9651329db3d1a03db63c6e411ba4e5ac8110dab498 0.0s done
+#17 exporting manifest list sha256:e04a04cf82595daf27a04b509b0f4895fd283b11d1c628f154a572dd1ef2ed8a 0.0s done
+#17 naming to docker.io/library/k5-day14-scaling-agent:latest done
+#17 unpacking to docker.io/library/k5-day14-scaling-agent:latest 0.0s done
+#17 DONE 0.2s
+
+#18 resolving provenance for metadata file
+#18 DONE 0.0s
+ Image k5-day14-scaling-agent Built 
+ Network k5-day14-scaling_agent_net Creating 
+ Network k5-day14-scaling_agent_net Creating 
+ Network k5-day14-scaling_agent_net Created 
+ Network k5-day14-scaling_agent_net Created 
+ Container k5-day14-scaling-redis-1 Creating 
+ Container k5-day14-scaling-redis-1 Created 
+ Container k5-day14-scaling-agent-3 Creating 
+ Container k5-day14-scaling-agent-2 Creating 
+ Container k5-day14-scaling-agent-1 Creating 
+ Container k5-day14-scaling-agent-1 Created 
+ Container k5-day14-scaling-agent-3 Created 
+ Container k5-day14-scaling-nginx-1 Creating 
+ Container k5-day14-scaling-agent-2 Created 
+ Container k5-day14-scaling-nginx-1 Created 
+ Container k5-day14-scaling-redis-1 Starting 
+ Container k5-day14-scaling-redis-1 Started 
+ Container k5-day14-scaling-redis-1 Waiting 
+ Container k5-day14-scaling-redis-1 Healthy 
+ Container k5-day14-scaling-agent-1 Starting 
+ Container k5-day14-scaling-agent-1 Started 
+ Container k5-day14-scaling-agent-2 Starting 
+ Container k5-day14-scaling-agent-2 Started 
+ Container k5-day14-scaling-agent-3 Starting 
+ Container k5-day14-scaling-agent-3 Started 
+ Container k5-day14-scaling-nginx-1 Starting 
+ Container k5-day14-scaling-nginx-1 Started 

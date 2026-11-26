@@ -1,0 +1,34 @@
+docker :  Network k5-day14-observability_obs_net Creating 
+At line:2 char:56
++ ... RATE='0.3'; docker compose -p k5-day14-observability -f 06-lab-comple ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Network k5-day...s_net Creating :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Network k5-day14-observability_obs_net Creating 
+ Network k5-day14-observability_obs_net Created 
+ Network k5-day14-observability_obs_net Created 
+ Container k5-day14-observability-prometheus-1 Creating 
+ Container k5-day14-observability-jaeger-1 Creating 
+ Container k5-day14-observability-jaeger-1 Created 
+ Container k5-day14-observability-agent-1 Creating 
+ Container k5-day14-observability-prometheus-1 Created 
+ Container k5-day14-observability-grafana-1 Creating 
+ Container k5-day14-observability-agent-1 Created 
+ Container k5-day14-observability-nginx-1 Creating 
+ Container k5-day14-observability-grafana-1 Created 
+ Container k5-day14-observability-nginx-1 Created 
+ Container k5-day14-observability-locust-1 Creating 
+ Container k5-day14-observability-locust-1 Created 
+ Container k5-day14-observability-jaeger-1 Starting 
+ Container k5-day14-observability-prometheus-1 Starting 
+ Container k5-day14-observability-jaeger-1 Started 
+ Container k5-day14-observability-agent-1 Starting 
+ Container k5-day14-observability-prometheus-1 Started 
+ Container k5-day14-observability-grafana-1 Starting 
+ Container k5-day14-observability-agent-1 Started 
+ Container k5-day14-observability-nginx-1 Starting 
+ Container k5-day14-observability-grafana-1 Started 
+ Container k5-day14-observability-nginx-1 Started 
+ Container k5-day14-observability-locust-1 Starting 
+ Container k5-day14-observability-locust-1 Started 

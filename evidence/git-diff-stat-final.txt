@@ -1,0 +1,21 @@
+ .gitignore                                         |   3 +
+ 05-scaling-reliability/production/nginx.conf       |   3 +
+ 06-lab-complete/.dockerignore                      |  20 +--
+ 06-lab-complete/.env.example                       |  14 ++-
+ 06-lab-complete/Dockerfile                         |  31 +++--
+ 06-lab-complete/app/auth.py                        |  26 ++--
+ 06-lab-complete/app/config.py                      |  42 ++++---
+ 06-lab-complete/app/cost_guard.py                  |  61 ++++++++--
+ 06-lab-complete/app/main.py                        | 134 ++++++++++++++++-----
+ 06-lab-complete/app/rate_limiter.py                |  34 ++++--
+ 06-lab-complete/app/redis_client.py                |  21 ++--
+ .../benchmark-observability/develop/app.py         |   5 +
+ .../develop/utils/mock_llm.py                      |   6 +
+ .../benchmark-observability/production/Dockerfile  |   1 +
+ .../production/docker-compose.yml                  |   2 +-
+ .../production/utils/mock_llm.py                   |   6 +
+ 06-lab-complete/docker-compose.yml                 |  30 +++--
+ 06-lab-complete/railway.toml                       |  17 +--
+ 06-lab-complete/render.yaml                        |  28 +++--
+ README.md                                          |   2 +
+ 20 files changed, 337 insertions(+), 149 deletions(-)

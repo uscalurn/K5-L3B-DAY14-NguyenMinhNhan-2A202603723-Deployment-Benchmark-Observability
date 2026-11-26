@@ -1,0 +1,24 @@
+Missing key
+HTTP/1.1 401 Unauthorized
+date: Thu, 26 Nov 2026 11:28:52 GMT
+server: uvicorn
+content-length: 67
+content-type: application/json
+
+{"detail":"Missing API key. Include header: X-API-Key: <your-key>"}
+Wrong key
+HTTP/1.1 403 Forbidden
+date: Thu, 26 Nov 2026 11:28:52 GMT
+server: uvicorn
+content-length: 29
+content-type: application/json
+
+{"detail":"Invalid API key."}
+Valid key (redacted)
+HTTP/1.1 200 OK
+date: Thu, 26 Nov 2026 11:28:52 GMT
+server: uvicorn
+content-length: 122
+content-type: application/json
+
+{"question":"Hello","answer":"Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận."}

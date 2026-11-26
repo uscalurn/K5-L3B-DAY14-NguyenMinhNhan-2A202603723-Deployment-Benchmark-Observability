@@ -98,7 +98,7 @@ services:
     image: jaegertracing/jaeger:2.23.0
     ports:
       - "16686:16686"   # Jaeger UI
-      - "4318:4318"     # OTLP/HTTP (cho phép app chạy ngoài Docker gửi trace vào)
+      - "${OTLP_HOST_PORT:-4318}:4318" # configurable when Windows reserves port 4318
     networks: [obs_net]
 
   # ──────────────────────────────────────

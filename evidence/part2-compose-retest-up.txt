@@ -1,0 +1,33 @@
+docker : time="2026-11-26T18:35:36+07:00" level=warning msg="D:\\vinuni\\Lab14\\K5-L3B-DAY14-NguyenMinhNhan-2A202603723
+-Deployment-Benchmark-Observability\\02-docker\\production\\docker-compose.yml: the attribute `version` is obsolete, 
+it will be ignored, please remove it to avoid potential confusion"
+At line:2 char:1
++ docker compose -p k5-day14-docker -f 02-docker/production/docker-comp ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (time="2026-11-2...tial confusion":String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Network k5-day14-docker_internal Creating 
+ Network k5-day14-docker_internal Creating 
+ Network k5-day14-docker_internal Created 
+ Network k5-day14-docker_internal Created 
+ Container k5-day14-docker-redis-1 Creating 
+ Container k5-day14-docker-qdrant-1 Creating 
+ Container k5-day14-docker-qdrant-1 Created 
+ Container k5-day14-docker-redis-1 Created 
+ Container k5-day14-docker-agent-1 Creating 
+ Container k5-day14-docker-agent-1 Created 
+ Container k5-day14-docker-nginx-1 Creating 
+ Container k5-day14-docker-nginx-1 Created 
+ Container k5-day14-docker-redis-1 Starting 
+ Container k5-day14-docker-qdrant-1 Starting 
+ Container k5-day14-docker-redis-1 Started 
+ Container k5-day14-docker-redis-1 Waiting 
+ Container k5-day14-docker-qdrant-1 Started 
+ Container k5-day14-docker-qdrant-1 Waiting 
+ Container k5-day14-docker-qdrant-1 Healthy 
+ Container k5-day14-docker-redis-1 Healthy 
+ Container k5-day14-docker-agent-1 Starting 
+ Container k5-day14-docker-agent-1 Started 
+ Container k5-day14-docker-nginx-1 Starting 
+ Container k5-day14-docker-nginx-1 Started 

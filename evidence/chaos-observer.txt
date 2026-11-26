@@ -1,0 +1,1 @@
+Both alerts firing: {'LLMCostBurnRateHigh': 29.87, 'AgentHighErrorRate': 90.08, 'AgentHighLatencyP95': 145.3}

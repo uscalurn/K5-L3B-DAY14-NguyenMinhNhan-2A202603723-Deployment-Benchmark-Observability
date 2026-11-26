@@ -1,0 +1,119 @@
+{
+  "status": "success",
+  "data": {
+    "activeTargets": [
+      {
+        "discoveredLabels": {
+          "__address__": "172.20.0.4:8000",
+          "__always_scrape_classic_histograms__": "false",
+          "__convert_classic_histograms_to_nhcb__": "false",
+          "__meta_dns_name": "agent",
+          "__metrics_path__": "/metrics",
+          "__scheme__": "http",
+          "__scrape_interval__": "5s",
+          "__scrape_native_histograms__": "false",
+          "__scrape_timeout__": "5s",
+          "job": "agent"
+        },
+        "labels": {
+          "instance": "172.20.0.4:8000",
+          "job": "agent"
+        },
+        "scrapePool": "agent",
+        "scrapeUrl": "http://172.20.0.4:8000/metrics",
+        "globalUrl": "http://172.20.0.4:8000/metrics",
+        "lastError": "",
+        "lastScrape": "2026-11-26T11:42:32.251908708Z",
+        "lastScrapeDuration": 0.008728801,
+        "health": "up",
+        "scrapeInterval": "5s",
+        "scrapeTimeout": "5s"
+      },
+      {
+        "discoveredLabels": {
+          "__address__": "172.20.0.9:8000",
+          "__always_scrape_classic_histograms__": "false",
+          "__convert_classic_histograms_to_nhcb__": "false",
+          "__meta_dns_name": "agent",
+          "__metrics_path__": "/metrics",
+          "__scheme__": "http",
+          "__scrape_interval__": "5s",
+          "__scrape_native_histograms__": "false",
+          "__scrape_timeout__": "5s",
+          "job": "agent"
+        },
+        "labels": {
+          "instance": "172.20.0.9:8000",
+          "job": "agent"
+        },
+        "scrapePool": "agent",
+        "scrapeUrl": "http://172.20.0.9:8000/metrics",
+        "globalUrl": "http://172.20.0.9:8000/metrics",
+        "lastError": "",
+        "lastScrape": "2026-11-26T11:42:33.63749708Z",
+        "lastScrapeDuration": 0.0033334,
+        "health": "up",
+        "scrapeInterval": "5s",
+        "scrapeTimeout": "5s"
+      },
+      {
+        "discoveredLabels": {
+          "__address__": "172.20.0.8:8000",
+          "__always_scrape_classic_histograms__": "false",
+          "__convert_classic_histograms_to_nhcb__": "false",
+          "__meta_dns_name": "agent",
+          "__metrics_path__": "/metrics",
+          "__scheme__": "http",
+          "__scrape_interval__": "5s",
+          "__scrape_native_histograms__": "false",
+          "__scrape_timeout__": "5s",
+          "job": "agent"
+        },
+        "labels": {
+          "instance": "172.20.0.8:8000",
+          "job": "agent"
+        },
+        "scrapePool": "agent",
+        "scrapeUrl": "http://172.20.0.8:8000/metrics",
+        "globalUrl": "http://172.20.0.8:8000/metrics",
+        "lastError": "",
+        "lastScrape": "2026-11-26T11:42:32.716454139Z",
+        "lastScrapeDuration": 0.0045368,
+        "health": "up",
+        "scrapeInterval": "5s",
+        "scrapeTimeout": "5s"
+      },
+      {
+        "discoveredLabels": {
+          "__address__": "localhost:9090",
+          "__always_scrape_classic_histograms__": "false",
+          "__convert_classic_histograms_to_nhcb__": "false",
+          "__metrics_path__": "/metrics",
+          "__scheme__": "http",
+          "__scrape_interval__": "5s",
+          "__scrape_native_histograms__": "false",
+          "__scrape_timeout__": "5s",
+          "job": "prometheus"
+        },
+        "labels": {
+          "instance": "localhost:9090",
+          "job": "prometheus"
+        },
+        "scrapePool": "prometheus",
+        "scrapeUrl": "http://localhost:9090/metrics",
+        "globalUrl": "http://ed181f20a3d1:9090/metrics",
+        "lastError": "",
+        "lastScrape": "2026-11-26T11:42:32.644085737Z",
+        "lastScrapeDuration": 0.0063855,
+        "health": "up",
+        "scrapeInterval": "5s",
+        "scrapeTimeout": "5s"
+      }
+    ],
+    "droppedTargets": [],
+    "droppedTargetCounts": {
+      "agent": 0,
+      "prometheus": 0
+    }
+  }
+}

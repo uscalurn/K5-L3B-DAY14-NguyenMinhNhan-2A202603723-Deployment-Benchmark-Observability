@@ -1,0 +1,18 @@
+WARNING:root:OPENAI_API_KEY not set — using mock LLM
+INFO:     Started server process [14]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:46444 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46460 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46464 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46466 - "GET /ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46470 - "GET /ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46480 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46482 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46484 - "POST /ask HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:46494 - "POST /ask HTTP/1.1" 422 Unprocessable Entity
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [14]

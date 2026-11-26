@@ -1,0 +1,14 @@
+docker : INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+At line:2 char:381
++ ... -Seconds 2; docker logs k5-day14-docker-prod > evidence/part2-product ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (INFO:     Uvico...CTRL+C to quit):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+INFO:     Started parent process [1]
+INFO:     Started server process [9]
+INFO:     Waiting for application startup.
+{"time":"2026-11-26 11:27:07,298","level":"INFO","msg":"Starting agent..."}
+INFO:     Started server process [8]
+INFO:     Waiting for application startup.
+{"time":"2026-11-26 11:27:07,325","level":"INFO","msg":"Starting agent..."}

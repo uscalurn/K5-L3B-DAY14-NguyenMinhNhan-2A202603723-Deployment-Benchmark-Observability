@@ -1,0 +1,19 @@
+docker : error: no such object: instance-d2274e
+At line:2 char:1
++ docker run --rm --name k5-day14-failure-test --network host -v /var/r ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (error: no such object: instance-d2274e:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Traceback (most recent call last):
+  File "/workspace/scripts/test_scaling_failure.py", line 45, in <module>
+    main()
+  File "/workspace/scripts/test_scaling_failure.py", line 22, in main
+    inspect = json.loads(subprocess.check_output(["docker", "inspect", target]))[0]
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['docker', 'inspect', 'instance-d2274e']' returned non-zero exit status 1.

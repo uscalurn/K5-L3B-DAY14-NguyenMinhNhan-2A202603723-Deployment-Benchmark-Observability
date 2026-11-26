@@ -1,0 +1,43 @@
+Jaeger
+Search
+Compare
+System Architecture
+About Jaeger
+observable-agent: POST /ask
+29c5d6c
+GenAI View
+Trace StartNovember 26 2026, 19:02:11.739Duration850msServices1Depth3Total Spans4
+GenAI calls: 1
+0μs
+213ms
+425ms
+638ms
+850ms
+Service & Span Name
+0μs
+213ms
+425ms
+638ms
+850ms
+1
+observable-agent POST /ask
+503
+POST
+850ms
+2
+observable-agent agent.run
+849ms
+observable-agent agent.retrieve_context
+23.5ms
+observable-agent chat mock-llm-small
+mock-llm-small
+825ms
+chat mock-llm-small
+Service:observable-agentDuration:825msStart Time:24.58ms
+Details
+GenAI
+Attributes:error.type=upstream_unavailablegen_ai.operation.name=chatgen_ai.provider.name=mockgen_ai.request.model=mock-llm-small
+Resource:agent.version=v2deployment.environment.name=labservice.instance.id=0f39af227982service.name=observable-agentservice.version=1.0.0telemetry.sdk.language=pythontelemetry.sdk.name=opentelemetrytelemetry.sdk.version=1.45.2
+ Events (1)
+ 267cc684a22cf958
+Copy

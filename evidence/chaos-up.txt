@@ -1,0 +1,23 @@
+docker :  Container k5-day14-observability-nginx-1 Running 
+At line:2 char:794
++ ... RATE='0.3'; docker compose -p k5-day14-observability -f 06-lab-comple ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Container k5-d...ginx-1 Running :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Container k5-day14-observability-prometheus-1 Running 
+ Container k5-day14-observability-grafana-1 Running 
+ Container k5-day14-observability-jaeger-1 Running 
+ Container k5-day14-observability-locust-1 Running 
+ Container k5-day14-observability-agent-3 Recreate 
+ Container k5-day14-observability-agent-2 Recreate 
+ Container k5-day14-observability-agent-1 Recreate 
+ Container k5-day14-observability-agent-3 Recreated 
+ Container k5-day14-observability-agent-2 Recreated 
+ Container k5-day14-observability-agent-1 Recreated 
+ Container k5-day14-observability-agent-1 Starting 
+ Container k5-day14-observability-agent-1 Started 
+ Container k5-day14-observability-agent-2 Starting 
+ Container k5-day14-observability-agent-2 Started 
+ Container k5-day14-observability-agent-3 Starting 
+ Container k5-day14-observability-agent-3 Started 

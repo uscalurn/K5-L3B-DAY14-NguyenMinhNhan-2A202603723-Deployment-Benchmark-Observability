@@ -1,0 +1,303 @@
+docker : time="2026-11-26T18:27:27+07:00" level=warning msg="D:\\vinuni\\Lab14\\K5-L3B-DAY14-NguyenMinhNhan-2A202603723
+-Deployment-Benchmark-Observability\\02-docker\\production\\docker-compose.yml: the attribute `version` is obsolete, 
+it will be ignored, please remove it to avoid potential confusion"
+At line:2 char:123
++ ... Out-Null }; docker compose -p k5-day14-docker -f 02-docker/production ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (time="2026-11-2...tial confusion":String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Image qdrant/qdrant:v1.9.0 Pulling 
+ Image nginx:alpine Pulling 
+ 881fc932939e Pulling fs layer 0B
+ e5f8fe67c1e1 Pulling fs layer 0B
+ 272cbe758287 Pulling fs layer 0B
+ fbbe454312b9 Pulling fs layer 0B
+ 96001c9779a1 Pulling fs layer 0B
+ 85b05bfd25bc Pulling fs layer 0B
+ e9820988621b Pulling fs layer 0B
+ 3623869d224d Pulling fs layer 0B
+ 881fc932939e Already exists 0B
+ 881fc932939e Extracting 1B
+ 4f4fb700ef54 Pulling fs layer 0B
+ d654115ed966 Pulling fs layer 0B
+ b620798c48a6 Pulling fs layer 0B
+ 7e438f701ce0 Pulling fs layer 0B
+ 13808c22b207 Pulling fs layer 0B
+ 0358ec7769a4 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ 3cdc66ab1ff8 Pulling fs layer 0B
+ 287bca830df3 Pulling fs layer 0B
+ 4f4fb700ef54 Already exists 0B
+ 881fc932939e Extracting 1B
+ 881fc932939e Extracting 1B
+ 881fc932939e Pull complete 0B
+ 96001c9779a1 Download complete 0B
+ e5f8fe67c1e1 Downloading 1.049MB
+ e5f8fe67c1e1 Downloading 1.049MB
+ e5f8fe67c1e1 Downloading 2.097MB
+ 272cbe758287 Downloading 1.049MB
+ 272cbe758287 Downloading 1.049MB
+ fbbe454312b9 Download complete 0B
+ e5f8fe67c1e1 Downloading 3.146MB
+ e5f8fe67c1e1 Downloading 4.194MB
+ 272cbe758287 Downloading 2.097MB
+ e5f8fe67c1e1 Downloading 4.194MB
+ 272cbe758287 Downloading 3.146MB
+ e9820988621b Download complete 0B
+ e5f8fe67c1e1 Downloading 6.291MB
+ 272cbe758287 Download complete 0B
+ 272cbe758287 Extracting 1B
+ e5f8fe67c1e1 Downloading 8.389MB
+ 272cbe758287 Extracting 1B
+ e5f8fe67c1e1 Downloading 9.437MB
+ 272cbe758287 Extracting 1B
+ 85b05bfd25bc Download complete 0B
+ 3623869d224d Download complete 0B
+ e5f8fe67c1e1 Downloading 11.53MB
+ 272cbe758287 Extracting 1B
+ e5f8fe67c1e1 Downloading 13.63MB
+ 272cbe758287 Extracting 1B
+ e5f8fe67c1e1 Downloading 15.73MB
+ 272cbe758287 Extracting 1B
+ e5f8fe67c1e1 Downloading 17.83MB
+ 272cbe758287 Extracting 1B
+ e5f8fe67c1e1 Downloading 18.87MB
+ 272cbe758287 Extracting 1B
+ b620798c48a6 Downloading 1.049MB
+ e5f8fe67c1e1 Downloading 19.92MB
+ 272cbe758287 Extracting 1B
+ b620798c48a6 Downloading 3.146MB
+ e5f8fe67c1e1 Download complete 0B
+ 272cbe758287 Extracting 1B
+ b620798c48a6 Downloading 4.194MB
+ 272cbe758287 Extracting 1B
+ b620798c48a6 Downloading 5.243MB
+ fbbe454312b9 Pull complete 0B
+ 272cbe758287 Pull complete 0B
+ b620798c48a6 Downloading 6.291MB
+ 13808c22b207 Downloading 1.049MB
+ 96001c9779a1 Pull complete 0B
+ 85b05bfd25bc Pull complete 0B
+ 13808c22b207 Downloading 2.097MB
+ b620798c48a6 Downloading 7.34MB
+ e9820988621b Pull complete 0B
+ b620798c48a6 Downloading 8.389MB
+ 13808c22b207 Downloading 3.146MB
+ 3623869d224d Pull complete 0B
+ e5f8fe67c1e1 Extracting 1B
+ 13808c22b207 Downloading 3.146MB
+ b620798c48a6 Downloading 9.437MB
+ e5f8fe67c1e1 Extracting 1B
+ b620798c48a6 Downloading 10.49MB
+ 7e438f701ce0 Downloading 1.049MB
+ 13808c22b207 Downloading 4.194MB
+ e5f8fe67c1e1 Extracting 1B
+ b620798c48a6 Downloading 11.53MB
+ 7e438f701ce0 Downloading 1.049MB
+ 13808c22b207 Downloading 5.243MB
+ e5f8fe67c1e1 Extracting 1B
+ b620798c48a6 Downloading 11.53MB
+ 7e438f701ce0 Downloading 1.049MB
+ 13808c22b207 Downloading 6.291MB
+ e5f8fe67c1e1 Extracting 1B
+ 7e438f701ce0 Downloading 2.097MB
+ 13808c22b207 Downloading 7.34MB
+ b620798c48a6 Downloading 12.58MB
+ e5f8fe67c1e1 Extracting 1B
+ b620798c48a6 Downloading 13.63MB
+ 7e438f701ce0 Downloading 2.097MB
+ 13808c22b207 Downloading 8.389MB
+ e5f8fe67c1e1 Extracting 1B
+ 7e438f701ce0 Downloading 3.146MB
+ 13808c22b207 Downloading 8.389MB
+ b620798c48a6 Downloading 13.63MB
+ e5f8fe67c1e1 Extracting 1B
+ b620798c48a6 Downloading 14.68MB
+ 7e438f701ce0 Download complete 0B
+ e5f8fe67c1e1 Extracting 1B
+ 13808c22b207 Downloading 9.437MB
+ b620798c48a6 Downloading 15.73MB
+ 13808c22b207 Downloading 10.49MB
+ e5f8fe67c1e1 Extracting 1B
+ b620798c48a6 Downloading 16.78MB
+ 13808c22b207 Downloading 11.53MB
+ e5f8fe67c1e1 Extracting 1B
+ b620798c48a6 Downloading 17.83MB
+ 13808c22b207 Downloading 12.58MB
+ 0358ec7769a4 Download complete 0B
+ e5f8fe67c1e1 Extracting 2B
+ 13808c22b207 Downloading 12.58MB
+ b620798c48a6 Downloading 17.83MB
+ e5f8fe67c1e1 Extracting 2B
+ b620798c48a6 Downloading 18.87MB
+ 13808c22b207 Downloading 13.63MB
+ e5f8fe67c1e1 Pull complete 0B
+ 13808c22b207 Downloading 14.68MB
+ b620798c48a6 Downloading 19.92MB
+ d654115ed966 Download complete 0B
+ b620798c48a6 Downloading 22.02MB
+ 13808c22b207 Downloading 15.73MB
+ 3cdc66ab1ff8 Download complete 0B
+ b620798c48a6 Downloading 23.07MB
+ 13808c22b207 Downloading 17.83MB
+ 13808c22b207 Downloading 18.87MB
+ b620798c48a6 Download complete 0B
+ 13808c22b207 Downloading 19.92MB
+ 13808c22b207 Downloading 20.97MB
+ 13808c22b207 Downloading 22.02MB
+ 287bca830df3 Downloading 1.049MB
+ 13808c22b207 Downloading 24.12MB
+ 287bca830df3 Download complete 0B
+ 13808c22b207 Downloading 26.21MB
+ 13808c22b207 Downloading 27.26MB
+ d970fb760bb2 Download complete 0B
+ 13808c22b207 Downloading 28.31MB
+ 13808c22b207 Download complete 0B
+ 13808c22b207 Extracting 1B
+ 13808c22b207 Extracting 1B
+ 13808c22b207 Extracting 1B
+ fa74bfc17da9 Download complete 0B
+ 13808c22b207 Extracting 1B
+ 13808c22b207 Extracting 1B
+ 13808c22b207 Extracting 1B
+ 13808c22b207 Extracting 1B
+ 13808c22b207 Extracting 1B
+ 3872ed807ade Download complete 0B
+ Image nginx:alpine Pulled 
+ 13808c22b207 Extracting 1B
+ 13808c22b207 Extracting 1B
+ 13808c22b207 Extracting 2B
+ 13808c22b207 Extracting 2B
+ 13808c22b207 Extracting 2B
+ 13808c22b207 Extracting 2B
+ 13808c22b207 Extracting 2B
+ 13808c22b207 Extracting 2B
+ 13808c22b207 Extracting 2B
+ 13808c22b207 Extracting 2B
+ 13808c22b207 Extracting 2B
+ 13808c22b207 Extracting 2B
+ 13808c22b207 Pull complete 0B
+ 7e438f701ce0 Extracting 1B
+ 7e438f701ce0 Extracting 1B
+ 7e438f701ce0 Pull complete 0B
+ d654115ed966 Pull complete 0B
+ b620798c48a6 Extracting 1B
+ b620798c48a6 Extracting 1B
+ b620798c48a6 Extracting 1B
+ b620798c48a6 Extracting 1B
+ b620798c48a6 Extracting 1B
+ b620798c48a6 Extracting 1B
+ b620798c48a6 Extracting 1B
+ b620798c48a6 Extracting 1B
+ 0358ec7769a4 Pull complete 0B
+ 3cdc66ab1ff8 Pull complete 0B
+ b620798c48a6 Pull complete 0B
+ 287bca830df3 Extracting 1B
+ 4f4fb700ef54 Pull complete 0B
+ 287bca830df3 Pull complete 0B
+ Image qdrant/qdrant:v1.9.0 Pulled 
+ Image k5-day14-docker-agent Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 701B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 3.32kB 0.0s done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.11-slim
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 486B done
+#4 DONE 0.0s
+
+#5 [builder 1/5] FROM docker.io/library/python:3.11-slim@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c
+#5 resolve docker.io/library/python:3.11-slim@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c 0.0s done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 3.97kB done
+#6 DONE 0.0s
+
+#7 [builder 5/5] RUN pip install --no-cache-dir --user -r requirements.txt
+#7 CACHED
+
+#8 [runtime 4/8] COPY --from=builder /root/.local /home/appuser/.local
+#8 CACHED
+
+#9 [builder 3/5] RUN apt-get update && apt-get install -y     gcc     libpq-dev     && rm -rf /var/lib/apt/lists/*
+#9 CACHED
+
+#10 [builder 4/5] COPY 02-docker/production/requirements.txt .
+#10 CACHED
+
+#11 [builder 2/5] WORKDIR /app
+#11 CACHED
+
+#12 [runtime 5/8] COPY 02-docker/production/main.py .
+#12 CACHED
+
+#13 [runtime 6/8] RUN mkdir -p /app/utils
+#13 CACHED
+
+#14 [runtime 7/8] COPY utils/mock_llm.py /app/utils/mock_llm.py
+#14 CACHED
+
+#15 [runtime 2/8] RUN groupadd -r appuser && useradd -r -g appuser appuser
+#15 CACHED
+
+#16 [runtime 3/8] WORKDIR /app
+#16 CACHED
+
+#17 [runtime 8/8] RUN chown -R appuser:appuser /app
+#17 CACHED
+
+#18 exporting to image
+#18 exporting layers done
+#18 exporting manifest sha256:a6be55ec1f7bad1b577c98bdd109b57017669b161de0fe02bf91c7bac04447d2 0.0s done
+#18 exporting config sha256:68495a0e33cc56675447f96b1ad6227f03f6fc0da84bd80dba4b96042dab36c6
+#18 exporting config sha256:68495a0e33cc56675447f96b1ad6227f03f6fc0da84bd80dba4b96042dab36c6 0.0s done
+#18 exporting attestation manifest sha256:9de3befdca85b9fb57a8306c03384208000f627cc347e0695e7408752c66e94b 0.0s done
+#18 exporting manifest list sha256:18b3de8f4c4f597f0506433516eb9b4217d940d3bbe2d9e98d035c064cbeffc7 0.0s done
+#18 naming to docker.io/library/k5-day14-docker-agent:latest
+#18 naming to docker.io/library/k5-day14-docker-agent:latest done
+#18 unpacking to docker.io/library/k5-day14-docker-agent:latest 0.0s done
+#18 DONE 0.2s
+
+#19 resolving provenance for metadata file
+#19 DONE 0.0s
+ Image k5-day14-docker-agent Built 
+ Network k5-day14-docker_internal Creating 
+ Volume k5-day14-docker_qdrant_data Creating 
+ Network k5-day14-docker_internal Creating 
+ Volume k5-day14-docker_qdrant_data Creating 
+ Volume k5-day14-docker_redis_data Creating 
+ Volume k5-day14-docker_redis_data Creating 
+ Volume k5-day14-docker_redis_data Created 
+ Volume k5-day14-docker_redis_data Created 
+ Volume k5-day14-docker_qdrant_data Created 
+ Volume k5-day14-docker_qdrant_data Created 
+ Network k5-day14-docker_internal Created 
+ Network k5-day14-docker_internal Created 
+ Container k5-day14-docker-redis-1 Creating 
+ Container k5-day14-docker-qdrant-1 Creating 
+ Container k5-day14-docker-qdrant-1 Created 
+ Container k5-day14-docker-redis-1 Created 
+ Container k5-day14-docker-agent-1 Creating 
+ Container k5-day14-docker-agent-1 Created 
+ Container k5-day14-docker-nginx-1 Creating 
+ Container k5-day14-docker-nginx-1 Created 
+ Container k5-day14-docker-qdrant-1 Starting 
+ Container k5-day14-docker-redis-1 Starting 
+ Container k5-day14-docker-qdrant-1 Started 
+ Container k5-day14-docker-qdrant-1 Waiting 
+ Container k5-day14-docker-redis-1 Started 
+ Container k5-day14-docker-redis-1 Waiting 
+ Container k5-day14-docker-qdrant-1 Healthy 
+ Container k5-day14-docker-redis-1 Healthy 
+ Container k5-day14-docker-agent-1 Starting 
+ Container k5-day14-docker-agent-1 Started 
+ Container k5-day14-docker-nginx-1 Starting 
+ Container k5-day14-docker-nginx-1 Started 

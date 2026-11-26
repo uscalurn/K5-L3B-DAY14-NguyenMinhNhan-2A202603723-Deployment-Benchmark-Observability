@@ -1,0 +1,77 @@
+{
+  "slow": {
+    "trace_id": "9b85f5f0a1e691721a3a67b622026a8f",
+    "duration_ms": 1705.812098,
+    "llm_span": "chat mock-llm-small",
+    "llm_duration_ms": 1687.773997,
+    "llm_percent": 98.94255052938428,
+    "logs": [
+      {
+        "ts": "2026-11-26T12:02:11.737099+00:00",
+        "level": "INFO",
+        "service": "observable-agent",
+        "instance": "0f39af227982",
+        "event": "llm_call",
+        "trace_id": "9b85f5f0a1e691721a3a67b622026a8f",
+        "span_id": "2a17a4d4b39692bd",
+        "request_id": "16351b536628",
+        "model": "mock-llm-small",
+        "agent_version": "v2",
+        "input_tokens": 72,
+        "output_tokens": 40,
+        "cost_usd": 3.5e-05,
+        "llm_ms": 1688.4
+      },
+      {
+        "ts": "2026-11-26T12:02:11.737486+00:00",
+        "level": "INFO",
+        "service": "observable-agent",
+        "instance": "0f39af227982",
+        "event": "http_request",
+        "trace_id": "9b85f5f0a1e691721a3a67b622026a8f",
+        "span_id": "2a17a4d4b39692bd",
+        "request_id": "16351b536628",
+        "method": "POST",
+        "route": "/ask",
+        "status": 200,
+        "ms": 1705.3
+      }
+    ],
+    "url": "http://localhost:16686/trace/9b85f5f0a1e691721a3a67b622026a8f"
+  },
+  "error": {
+    "trace_id": "29c5d6c850863ad4e9867a72c1b336b1",
+    "duration_ms": 850.342649,
+    "llm_span": "chat mock-llm-small",
+    "llm_duration_ms": 824.771948,
+    "llm_percent": 96.9928944490705,
+    "logs": [
+      {
+        "ts": "2026-11-26T12:02:12.589321+00:00",
+        "level": "INFO",
+        "service": "observable-agent",
+        "instance": "0f39af227982",
+        "event": "llm_error",
+        "trace_id": "29c5d6c850863ad4e9867a72c1b336b1",
+        "span_id": "c345ed791c02adf4",
+        "request_id": "96147524db23",
+        "error": "Upstream LLM error: 503 Service Unavailable (mock)"
+      },
+      {
+        "ts": "2026-11-26T12:02:12.589595+00:00",
+        "level": "INFO",
+        "service": "observable-agent",
+        "instance": "0f39af227982",
+        "event": "http_request",
+        "trace_id": "29c5d6c850863ad4e9867a72c1b336b1",
+        "span_id": "c345ed791c02adf4",
+        "request_id": "96147524db23",
+        "method": "POST",
+        "route": "/ask",
+        "status": 503,
+        "ms": 849.7
+      }
+    ],
+    "url": "http://localhost:16686/trace/29c5d6c850863ad4e9867a72c1b336b1"
+  }
+}

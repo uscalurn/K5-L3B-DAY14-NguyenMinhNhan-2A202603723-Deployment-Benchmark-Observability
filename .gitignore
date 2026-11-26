@@ -20,6 +20,9 @@ build/
 venv/
 env/
 .venv/
+.venv-linux/
+.tools/
+.browser-profile/
 
 # ── IDE ──────────────────────────────��────────────────────
 .vscode/

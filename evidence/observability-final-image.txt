@@ -1,0 +1,74 @@
+docker :  Image k5-day14-observability-agent Building 
+At line:2 char:56
++ ... RATE='0.3'; docker compose -p k5-day14-observability -f 06-lab-comple ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Image k5-day14...agent Building :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+#1 [internal] load local bake definitions
+#1 reading from stdin 773B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 1.43kB 0.0s done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.11-slim
+#3 DONE 0.2s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 156B 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 DONE 0.0s
+
+#6 [builder 1/4] FROM docker.io/library/python:3.11-slim@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c
+#6 resolve docker.io/library/python:3.11-slim@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c 0.1s done
+#6 DONE 0.1s
+
+#5 [internal] load build context
+#5 transferring context: 289B done
+#5 DONE 0.0s
+
+#7 [runtime 4/7] COPY --from=builder /root/.local /home/agent/.local
+#7 CACHED
+
+#8 [runtime 5/7] COPY app/ ./app/
+#8 CACHED
+
+#9 [runtime 3/7] WORKDIR /app
+#9 CACHED
+
+#10 [runtime 6/7] COPY utils/ ./utils/
+#10 CACHED
+
+#11 [runtime 2/7] RUN groupadd -r agent && useradd -r -g agent -d /app agent
+#11 CACHED
+
+#12 [builder 4/4] RUN pip install --no-cache-dir --user -r requirements.txt
+#12 CACHED
+
+#13 [builder 2/4] WORKDIR /build
+#13 CACHED
+
+#14 [builder 3/4] COPY requirements.txt .
+#14 CACHED
+
+#15 [runtime 7/7] RUN chown -R agent:agent /app
+#15 CACHED
+
+#16 exporting to image
+#16 exporting layers 0.0s done
+#16 exporting manifest sha256:6ecf1659a0b92f695312204c59993cc2cdaba97b4ce528338bad02f3041e25b6 done
+#16 exporting config sha256:e4303e78224d35decdd24daff1f1d15e2768eb11306614fd9f75b33a16e6038a done
+#16 exporting attestation manifest sha256:082c6d97910d7bed18c61604b47cdd1975fd928dde6038021e52e477a6942364 0.0s done
+#16 exporting manifest list sha256:f2c5666eb50109e4315b3c3ac967084f38a5744fae8a821897798e556a70d21f
+#16 exporting manifest list sha256:f2c5666eb50109e4315b3c3ac967084f38a5744fae8a821897798e556a70d21f 0.0s done
+#16 naming to docker.io/library/k5-day14-observability-agent:latest done
+#16 unpacking to docker.io/library/k5-day14-observability-agent:latest 0.0s done
+#16 DONE 0.2s
+
+#17 resolving provenance for metadata file
+#17 DONE 0.1s
+ Image k5-day14-observability-agent Built 

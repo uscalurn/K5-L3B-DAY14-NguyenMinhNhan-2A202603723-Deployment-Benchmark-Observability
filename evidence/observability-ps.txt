@@ -1,0 +1,7 @@
+NAME                                  IMAGE                          COMMAND                  SERVICE      CREATED              STATUS                                     PORTS
+k5-day14-observability-agent-1        k5-day14-observability-agent   "uvicorn app.main:ap…"   agent        2 seconds ago        Up Less than a second (health: starting)   8000/tcp
+k5-day14-observability-grafana-1      grafana/grafana:13.2.4         "/run.sh"                grafana      About a minute ago   Up 53 seconds                              0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp
+k5-day14-observability-jaeger-1       jaegertracing/jaeger:2.23.0    "/cmd/jaeger/jaeger-…"   jaeger       57 seconds ago       Up 55 seconds                              0.0.0.0:16686->16686/tcp, [::]:16686->16686/tcp, 0.0.0.0:14318->4318/tcp, [::]:14318->4318/tcp
+k5-day14-observability-locust-1       locustio/locust:2.47.0         "locust -f /mnt/locu…"   locust       About a minute ago   Up 53 seconds                              0.0.0.0:8089->8089/tcp, [::]:8089->8089/tcp
+k5-day14-observability-nginx-1        nginx:1.28-alpine              "/docker-entrypoint.…"   nginx        About a minute ago   Up 53 seconds                              0.0.0.0:8080->80/tcp, [::]:8080->80/tcp
+k5-day14-observability-prometheus-1   prom/prometheus:v3.16.0        "/bin/prometheus --c…"   prometheus   About a minute ago   Up 54 seconds                              0.0.0.0:9090->9090/tcp, [::]:9090->9090/tcp

@@ -1,0 +1,3 @@
+0156c5709b41
+PASS: one instance stopped; six requests succeeded; all 14 messages preserved in Redis
+0156c5709b41

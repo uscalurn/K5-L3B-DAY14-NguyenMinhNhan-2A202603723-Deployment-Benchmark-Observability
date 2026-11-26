@@ -1,0 +1,28 @@
+{
+  "host_os": "Windows",
+  "host_python_for_orchestration": "3.11.9",
+  "linux_agent_environment": {
+    "os_name": "posix",
+    "python": "3.11.18 (main, Nov 24 2026, 05:00:19) [GCC 14.2.0]",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+    "cpu_count": 12,
+    "phase": "baseline",
+    "dataset_sha256": "22e672344ef72779959f3cf480391cef247b2f8ce86415010ddea9b315e959ec",
+    "mock_sha256": "e006f6588fb077b3492f6ef0aec0daaa8692e198ad6ed16e8ff290d72a499996",
+    "load_error_rate": 0.01,
+    "eval_error_rate": 0,
+    "default_slow_rate": 0.03,
+    "requests": 300,
+    "timestamp_utc": "2026-11-26T11:29:01Z"
+  },
+  "docker": {
+    "ServerVersion": "29.9.3",
+    "OperatingSystem": "Docker Desktop",
+    "KernelVersion": "6.18.58.1-microsoft-standard-WSL2",
+    "NCPU": 12,
+    "MemTotal": 16647987200
+  },
+  "wsl_distro_available": "docker-desktop (WSL2)",
+  "native_ubuntu_python_verified": false,
+  "agent_python_was_windows": false
+}

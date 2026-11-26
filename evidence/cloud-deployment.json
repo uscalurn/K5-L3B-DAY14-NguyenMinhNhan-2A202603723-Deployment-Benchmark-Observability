@@ -1,0 +1,54 @@
+{
+  "configured_variable_names": [
+    "AGENT_API_KEY",
+    "DAILY_BUDGET_USD",
+    "ENVIRONMENT",
+    "LOG_LEVEL",
+    "PORT",
+    "RATE_LIMIT_PER_MINUTE",
+    "REDIS_URL"
+  ],
+  "secret_values_redacted": true,
+  "redis_reference_requested": "${{Redis.REDIS_URL}}",
+  "PORT": "8000",
+  "ENVIRONMENT": "production",
+  "agent_key_matches_local_secret": true,
+  "redis_url_configured": true,
+  "deployment": {
+    "id": "3fa6e802-2d62-482b-9d8e-88e62ed6feb1",
+    "status": "SUCCESS",
+    "createdAt": "2026-11-26T11:49:48.740Z"
+  },
+  "project_id": "820cf604-78d2-4cf3-96b5-08e2b1ac52ee",
+  "service_id": "87c83f80-2047-4956-8017-3ba7daac7b8b",
+  "redis_service_id": "890c97aa-c58b-4cb7-ba7b-d0457ce6694d",
+  "base": "https://agent-production-7fa72dfb.up.railway.app",
+  "credit_before": {
+    "creditBalance": 5,
+    "hasExhaustedFreePlan": false,
+    "isTrialing": true,
+    "isUsageSubscriber": false,
+    "remainingUsageCreditBalance": 5,
+    "trialDaysRemaining": 30
+  },
+  "credit_after": {
+    "creditBalance": 5,
+    "hasExhaustedFreePlan": false,
+    "isTrialing": true,
+    "isUsageSubscriber": false,
+    "remainingUsageCreditBalance": 4.999792964466466,
+    "trialDaysRemaining": 30
+  },
+  "credit_final": {
+    "creditBalance": 5,
+    "hasExhaustedFreePlan": false,
+    "isTrialing": true,
+    "isUsageSubscriber": false,
+    "remainingUsageCreditBalance": 4.999206092054348,
+    "trialDaysRemaining": 30
+  },
+  "plan_enum_before": "HOBBY",
+  "plan_enum_final": "HOBBY",
+  "plan_upgraded_by_codex": false,
+  "final_audit_utc": "2026-11-26T12:07:55.039129+00:00"
+}

@@ -1,0 +1,267 @@
+docker : #0 building with "desktop-linux" instance using docker driver
+At line:2 char:262
++ ... d.txt 2>&1; docker build -f 02-docker/develop/Dockerfile -t my-agent: ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (#0 building wit...g docker driver:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.36kB 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/python:3.11
+#2 ...
+
+#3 [auth] library/python:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.11
+#2 DONE 3.3s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 486B 0.0s done
+#4 DONE 0.1s
+
+#5 [internal] load build context
+#5 transferring context: 2.61kB 0.0s done
+#5 DONE 0.1s
+
+#6 [1/7] FROM docker.io/library/python:3.11@sha256:1829edfddfa93b381f575e89221003055b9a0b6cf03dfe786edd798bb6817e83
+#6 resolve docker.io/library/python:3.11@sha256:1829edfddfa93b381f575e89221003055b9a0b6cf03dfe786edd798bb6817e83 0.1s 
+done
+#6 DONE 0.3s
+
+#6 [1/7] FROM docker.io/library/python:3.11@sha256:1829edfddfa93b381f575e89221003055b9a0b6cf03dfe786edd798bb6817e83
+#6 sha256:405896332490b36beec1da0a0cbe7bc4223672fb5555f52907f26318e8826e32 0B / 247B 0.2s
+#6 sha256:fa3fd96fbefb9f21799967d25979a970d25083808eb3abcfc9bc4511b501fa58 0B / 24.08MB 0.2s
+#6 sha256:333ec3b0a17780f7f0d76ec480f87c3e90842b8f38fe7dc31c33dc9b2a571ea8 0B / 6.09MB 0.2s
+#6 sha256:807982f6af4fc03f2d394347e6e9bcaab579df144f168742316271ff8f226ac1 0B / 237.38MB 0.2s
+#6 sha256:405896332490b36beec1da0a0cbe7bc4223672fb5555f52907f26318e8826e32 247B / 247B 0.3s done
+#6 sha256:c2acb1a7e2440113768de2c5a81ca8c6c89281a433d4e9f05eecc3082aac2c04 0B / 67.82MB 0.2s
+#6 sha256:fa3fd96fbefb9f21799967d25979a970d25083808eb3abcfc9bc4511b501fa58 3.15MB / 24.08MB 1.1s
+#6 sha256:fa3fd96fbefb9f21799967d25979a970d25083808eb3abcfc9bc4511b501fa58 5.24MB / 24.08MB 1.4s
+#6 sha256:333ec3b0a17780f7f0d76ec480f87c3e90842b8f38fe7dc31c33dc9b2a571ea8 1.05MB / 6.09MB 1.5s
+#6 sha256:fa3fd96fbefb9f21799967d25979a970d25083808eb3abcfc9bc4511b501fa58 7.34MB / 24.08MB 1.8s
+#6 sha256:333ec3b0a17780f7f0d76ec480f87c3e90842b8f38fe7dc31c33dc9b2a571ea8 2.10MB / 6.09MB 2.0s
+#6 sha256:333ec3b0a17780f7f0d76ec480f87c3e90842b8f38fe7dc31c33dc9b2a571ea8 3.15MB / 6.09MB 2.6s
+#6 sha256:fa3fd96fbefb9f21799967d25979a970d25083808eb3abcfc9bc4511b501fa58 9.44MB / 24.08MB 2.9s
+#6 sha256:333ec3b0a17780f7f0d76ec480f87c3e90842b8f38fe7dc31c33dc9b2a571ea8 4.19MB / 6.09MB 2.9s
+#6 sha256:c2acb1a7e2440113768de2c5a81ca8c6c89281a433d4e9f05eecc3082aac2c04 4.19MB / 67.82MB 2.6s
+#6 sha256:fa3fd96fbefb9f21799967d25979a970d25083808eb3abcfc9bc4511b501fa58 11.53MB / 24.08MB 3.2s
+#6 sha256:333ec3b0a17780f7f0d76ec480f87c3e90842b8f38fe7dc31c33dc9b2a571ea8 6.09MB / 6.09MB 3.2s done
+#6 sha256:f0be6780dc18eb58a60fabb4c8bedb0c3ea852f4f3c7d199d0dd2ca073068d3c 0B / 25.65MB 0.2s
+#6 sha256:fa3fd96fbefb9f21799967d25979a970d25083808eb3abcfc9bc4511b501fa58 13.63MB / 24.08MB 3.6s
+#6 sha256:c2acb1a7e2440113768de2c5a81ca8c6c89281a433d4e9f05eecc3082aac2c04 8.39MB / 67.82MB 3.3s
+#6 sha256:fa3fd96fbefb9f21799967d25979a970d25083808eb3abcfc9bc4511b501fa58 15.73MB / 24.08MB 3.9s
+#6 sha256:f0be6780dc18eb58a60fabb4c8bedb0c3ea852f4f3c7d199d0dd2ca073068d3c 2.10MB / 25.65MB 0.8s
+#6 sha256:fa3fd96fbefb9f21799967d25979a970d25083808eb3abcfc9bc4511b501fa58 17.83MB / 24.08MB 4.2s
+#6 sha256:f0be6780dc18eb58a60fabb4c8bedb0c3ea852f4f3c7d199d0dd2ca073068d3c 4.19MB / 25.65MB 1.1s
+#6 sha256:807982f6af4fc03f2d394347e6e9bcaab579df144f168742316271ff8f226ac1 12.58MB / 237.38MB 4.4s
+#6 sha256:c2acb1a7e2440113768de2c5a81ca8c6c89281a433d4e9f05eecc3082aac2c04 12.58MB / 67.82MB 4.1s
+#6 sha256:f0be6780dc18eb58a60fabb4c8bedb0c3ea852f4f3c7d199d0dd2ca073068d3c 6.29MB / 25.65MB 1.4s
+#6 sha256:fa3fd96fbefb9f21799967d25979a970d25083808eb3abcfc9bc4511b501fa58 19.92MB / 24.08MB 4.7s
+#6 sha256:f0be6780dc18eb58a60fabb4c8bedb0c3ea852f4f3c7d199d0dd2ca073068d3c 8.39MB / 25.65MB 1.7s
+#6 sha256:fa3fd96fbefb9f21799967d25979a970d25083808eb3abcfc9bc4511b501fa58 22.02MB / 24.08MB 5.0s
+#6 sha256:c2acb1a7e2440113768de2c5a81ca8c6c89281a433d4e9f05eecc3082aac2c04 16.78MB / 67.82MB 4.7s
+#6 sha256:fa3fd96fbefb9f21799967d25979a970d25083808eb3abcfc9bc4511b501fa58 24.08MB / 24.08MB 5.2s done
+#6 sha256:f0be6780dc18eb58a60fabb4c8bedb0c3ea852f4f3c7d199d0dd2ca073068d3c 10.49MB / 25.65MB 2.0s
+#6 sha256:133e21d3e00f3d2179ee10bc16a86f143abd8d09d42089b8b8542a3f01c80448 0B / 49.41MB 0.2s
+#6 sha256:c2acb1a7e2440113768de2c5a81ca8c6c89281a433d4e9f05eecc3082aac2c04 20.97MB / 67.82MB 5.3s
+#6 sha256:f0be6780dc18eb58a60fabb4c8bedb0c3ea852f4f3c7d199d0dd2ca073068d3c 12.58MB / 25.65MB 2.3s
+#6 sha256:f0be6780dc18eb58a60fabb4c8bedb0c3ea852f4f3c7d199d0dd2ca073068d3c 14.68MB / 25.65MB 2.7s
+#6 sha256:133e21d3e00f3d2179ee10bc16a86f143abd8d09d42089b8b8542a3f01c80448 3.15MB / 49.41MB 0.9s
+#6 sha256:c2acb1a7e2440113768de2c5a81ca8c6c89281a433d4e9f05eecc3082aac2c04 25.17MB / 67.82MB 6.0s
+#6 sha256:807982f6af4fc03f2d394347e6e9bcaab579df144f168742316271ff8f226ac1 25.17MB / 237.38MB 6.5s
+#6 sha256:f0be6780dc18eb58a60fabb4c8bedb0c3ea852f4f3c7d199d0dd2ca073068d3c 16.78MB / 25.65MB 3.2s
+#6 sha256:133e21d3e00f3d2179ee10bc16a86f143abd8d09d42089b8b8542a3f01c80448 6.29MB / 49.41MB 1.5s
+#6 sha256:f0be6780dc18eb58a60fabb4c8bedb0c3ea852f4f3c7d199d0dd2ca073068d3c 18.87MB / 25.65MB 3.5s
+#6 sha256:c2acb1a7e2440113768de2c5a81ca8c6c89281a433d4e9f05eecc3082aac2c04 29.36MB / 67.82MB 6.8s
+#6 sha256:f0be6780dc18eb58a60fabb4c8bedb0c3ea852f4f3c7d199d0dd2ca073068d3c 20.97MB / 25.65MB 3.9s
+#6 sha256:133e21d3e00f3d2179ee10bc16a86f143abd8d09d42089b8b8542a3f01c80448 9.44MB / 49.41MB 2.1s
+#6 sha256:f0be6780dc18eb58a60fabb4c8bedb0c3ea852f4f3c7d199d0dd2ca073068d3c 23.07MB / 25.65MB 4.2s
+#6 sha256:c2acb1a7e2440113768de2c5a81ca8c6c89281a433d4e9f05eecc3082aac2c04 33.55MB / 67.82MB 7.5s
+#6 sha256:f0be6780dc18eb58a60fabb4c8bedb0c3ea852f4f3c7d199d0dd2ca073068d3c 25.65MB / 25.65MB 4.7s done
+#6 sha256:133e21d3e00f3d2179ee10bc16a86f143abd8d09d42089b8b8542a3f01c80448 13.63MB / 49.41MB 2.9s
+#6 sha256:c2acb1a7e2440113768de2c5a81ca8c6c89281a433d4e9f05eecc3082aac2c04 37.75MB / 67.82MB 8.1s
+#6 sha256:807982f6af4fc03f2d394347e6e9bcaab579df144f168742316271ff8f226ac1 37.75MB / 237.38MB 8.7s
+#6 sha256:133e21d3e00f3d2179ee10bc16a86f143abd8d09d42089b8b8542a3f01c80448 16.78MB / 49.41MB 3.5s
+#6 sha256:133e21d3e00f3d2179ee10bc16a86f143abd8d09d42089b8b8542a3f01c80448 19.92MB / 49.41MB 3.8s
+#6 sha256:c2acb1a7e2440113768de2c5a81ca8c6c89281a433d4e9f05eecc3082aac2c04 41.94MB / 67.82MB 8.7s
+#6 sha256:133e21d3e00f3d2179ee10bc16a86f143abd8d09d42089b8b8542a3f01c80448 23.07MB / 49.41MB 4.2s
+#6 sha256:c2acb1a7e2440113768de2c5a81ca8c6c89281a433d4e9f05eecc3082aac2c04 46.14MB / 67.82MB 9.3s
+#6 sha256:133e21d3e00f3d2179ee10bc16a86f143abd8d09d42089b8b8542a3f01c80448 26.21MB / 49.41MB 4.7s
+#6 sha256:c2acb1a7e2440113768de2c5a81ca8c6c89281a433d4e9f05eecc3082aac2c04 50.33MB / 67.82MB 9.8s
+#6 sha256:133e21d3e00f3d2179ee10bc16a86f143abd8d09d42089b8b8542a3f01c80448 29.36MB / 49.41MB 5.0s
+#6 sha256:807982f6af4fc03f2d394347e6e9bcaab579df144f168742316271ff8f226ac1 51.38MB / 237.38MB 10.4s
+#6 sha256:133e21d3e00f3d2179ee10bc16a86f143abd8d09d42089b8b8542a3f01c80448 33.55MB / 49.41MB 5.4s
+#6 sha256:c2acb1a7e2440113768de2c5a81ca8c6c89281a433d4e9f05eecc3082aac2c04 54.53MB / 67.82MB 10.4s
+#6 sha256:133e21d3e00f3d2179ee10bc16a86f143abd8d09d42089b8b8542a3f01c80448 36.70MB / 49.41MB 5.9s
+#6 sha256:c2acb1a7e2440113768de2c5a81ca8c6c89281a433d4e9f05eecc3082aac2c04 58.72MB / 67.82MB 10.8s
+#6 sha256:133e21d3e00f3d2179ee10bc16a86f143abd8d09d42089b8b8542a3f01c80448 39.85MB / 49.41MB 6.2s
+#6 sha256:807982f6af4fc03f2d394347e6e9bcaab579df144f168742316271ff8f226ac1 63.96MB / 237.38MB 11.9s
+#6 sha256:c2acb1a7e2440113768de2c5a81ca8c6c89281a433d4e9f05eecc3082aac2c04 62.91MB / 67.82MB 11.4s
+#6 sha256:133e21d3e00f3d2179ee10bc16a86f143abd8d09d42089b8b8542a3f01c80448 42.99MB / 49.41MB 6.6s
+#6 sha256:133e21d3e00f3d2179ee10bc16a86f143abd8d09d42089b8b8542a3f01c80448 46.14MB / 49.41MB 6.9s
+#6 sha256:c2acb1a7e2440113768de2c5a81ca8c6c89281a433d4e9f05eecc3082aac2c04 67.82MB / 67.82MB 11.9s done
+#6 sha256:133e21d3e00f3d2179ee10bc16a86f143abd8d09d42089b8b8542a3f01c80448 49.41MB / 49.41MB 7.2s
+#6 sha256:133e21d3e00f3d2179ee10bc16a86f143abd8d09d42089b8b8542a3f01c80448 49.41MB / 49.41MB 7.2s done
+#6 extracting sha256:133e21d3e00f3d2179ee10bc16a86f143abd8d09d42089b8b8542a3f01c80448
+#6 sha256:807982f6af4fc03f2d394347e6e9bcaab579df144f168742316271ff8f226ac1 76.55MB / 237.38MB 12.8s
+#6 sha256:807982f6af4fc03f2d394347e6e9bcaab579df144f168742316271ff8f226ac1 90.18MB / 237.38MB 13.7s
+#6 sha256:807982f6af4fc03f2d394347e6e9bcaab579df144f168742316271ff8f226ac1 103.81MB / 237.38MB 14.6s
+#6 sha256:807982f6af4fc03f2d394347e6e9bcaab579df144f168742316271ff8f226ac1 116.39MB / 237.38MB 15.3s
+#6 sha256:807982f6af4fc03f2d394347e6e9bcaab579df144f168742316271ff8f226ac1 128.97MB / 237.38MB 16.2s
+#6 extracting sha256:133e21d3e00f3d2179ee10bc16a86f143abd8d09d42089b8b8542a3f01c80448 3.9s done
+#6 extracting sha256:f0be6780dc18eb58a60fabb4c8bedb0c3ea852f4f3c7d199d0dd2ca073068d3c
+#6 sha256:807982f6af4fc03f2d394347e6e9bcaab579df144f168742316271ff8f226ac1 142.61MB / 237.38MB 17.9s
+#6 extracting sha256:f0be6780dc18eb58a60fabb4c8bedb0c3ea852f4f3c7d199d0dd2ca073068d3c 1.9s done
+#6 extracting sha256:c2acb1a7e2440113768de2c5a81ca8c6c89281a433d4e9f05eecc3082aac2c04
+#6 sha256:807982f6af4fc03f2d394347e6e9bcaab579df144f168742316271ff8f226ac1 155.19MB / 237.38MB 19.1s
+#6 sha256:807982f6af4fc03f2d394347e6e9bcaab579df144f168742316271ff8f226ac1 167.77MB / 237.38MB 21.2s
+#6 sha256:807982f6af4fc03f2d394347e6e9bcaab579df144f168742316271ff8f226ac1 180.36MB / 237.38MB 22.7s
+#6 sha256:807982f6af4fc03f2d394347e6e9bcaab579df144f168742316271ff8f226ac1 192.94MB / 237.38MB 24.0s
+#6 extracting sha256:c2acb1a7e2440113768de2c5a81ca8c6c89281a433d4e9f05eecc3082aac2c04 6.0s done
+#6 sha256:807982f6af4fc03f2d394347e6e9bcaab579df144f168742316271ff8f226ac1 206.57MB / 237.38MB 24.9s
+#6 sha256:807982f6af4fc03f2d394347e6e9bcaab579df144f168742316271ff8f226ac1 219.15MB / 237.38MB 25.7s
+#6 sha256:807982f6af4fc03f2d394347e6e9bcaab579df144f168742316271ff8f226ac1 231.74MB / 237.38MB 26.4s
+#6 sha256:807982f6af4fc03f2d394347e6e9bcaab579df144f168742316271ff8f226ac1 237.38MB / 237.38MB 26.9s done
+#6 extracting sha256:807982f6af4fc03f2d394347e6e9bcaab579df144f168742316271ff8f226ac1
+#6 extracting sha256:807982f6af4fc03f2d394347e6e9bcaab579df144f168742316271ff8f226ac1 9.9s done
+#6 DONE 37.2s
+
+#6 [1/7] FROM docker.io/library/python:3.11@sha256:1829edfddfa93b381f575e89221003055b9a0b6cf03dfe786edd798bb6817e83
+#6 extracting sha256:333ec3b0a17780f7f0d76ec480f87c3e90842b8f38fe7dc31c33dc9b2a571ea8
+#6 extracting sha256:333ec3b0a17780f7f0d76ec480f87c3e90842b8f38fe7dc31c33dc9b2a571ea8 0.4s done
+#6 DONE 37.6s
+
+#6 [1/7] FROM docker.io/library/python:3.11@sha256:1829edfddfa93b381f575e89221003055b9a0b6cf03dfe786edd798bb6817e83
+#6 extracting sha256:fa3fd96fbefb9f21799967d25979a970d25083808eb3abcfc9bc4511b501fa58
+#6 extracting sha256:fa3fd96fbefb9f21799967d25979a970d25083808eb3abcfc9bc4511b501fa58 1.2s done
+#6 extracting sha256:405896332490b36beec1da0a0cbe7bc4223672fb5555f52907f26318e8826e32
+#6 extracting sha256:405896332490b36beec1da0a0cbe7bc4223672fb5555f52907f26318e8826e32 0.2s done
+#6 DONE 38.9s
+
+#7 [2/7] WORKDIR /app
+#7 DONE 0.4s
+
+#8 [3/7] COPY 02-docker/develop/requirements.txt .
+#8 DONE 0.1s
+
+#9 [4/7] RUN pip install --no-cache-dir -r requirements.txt
+#9 2.875 Collecting fastapi==0.115.0 (from -r requirements.txt (line 1))
+#9 3.091   Downloading fastapi-0.115.0-py3-none-any.whl.metadata (27 kB)
+#9 3.259 Collecting uvicorn==0.30.0 (from uvicorn[standard]==0.30.0->-r requirements.txt (line 2))
+#9 3.337   Downloading uvicorn-0.30.0-py3-none-any.whl.metadata (6.3 kB)
+#9 3.527 Collecting starlette<0.39.0,>=0.37.2 (from fastapi==0.115.0->-r requirements.txt (line 1))
+#9 3.572   Downloading starlette-0.38.6-py3-none-any.whl.metadata (6.0 kB)
+#9 4.090 Collecting pydantic!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,!=2.1.0,<3.0.0,>=1.7.4 (from fastapi==0.115.0->-r 
+requirements.txt (line 1))
+#9 4.131   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+#9 4.287      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 144.0/144.0 kB 1.1 MB/s eta 0:00:00
+#9 4.411 Collecting typing-extensions>=4.8.0 (from fastapi==0.115.0->-r requirements.txt (line 1))
+#9 4.458   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#9 4.616 Collecting click>=7.0 (from uvicorn==0.30.0->uvicorn[standard]==0.30.0->-r requirements.txt (line 2))
+#9 4.675   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#9 4.767 Collecting h11>=0.8 (from uvicorn==0.30.0->uvicorn[standard]==0.30.0->-r requirements.txt (line 2))
+#9 4.816   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#9 5.031 Collecting httptools>=0.5.0 (from uvicorn[standard]==0.30.0->-r requirements.txt (line 2))
+#9 5.094   Downloading 
+httptools-0.9.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (3.5 kB)
+#9 5.182 Collecting python-dotenv>=0.13 (from uvicorn[standard]==0.30.0->-r requirements.txt (line 2))
+#9 5.235   Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+#9 5.406 Collecting pyyaml>=5.1 (from uvicorn[standard]==0.30.0->-r requirements.txt (line 2))
+#9 5.467   Downloading 
+pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+#9 5.648 Collecting uvloop!=0.15.0,!=0.15.1,>=0.14.0 (from uvicorn[standard]==0.30.0->-r requirements.txt (line 2))
+#9 5.715   Downloading 
+uvloop-0.23.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (5.1 kB)
+#9 5.969 Collecting watchfiles>=0.13 (from uvicorn[standard]==0.30.0->-r requirements.txt (line 2))
+#9 6.041   Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.9 kB)
+#9 6.501 Collecting websockets>=10.4 (from uvicorn[standard]==0.30.0->-r requirements.txt (line 2))
+#9 6.564   Downloading 
+websockets-17.4-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.3 kB)
+#9 6.672 Collecting annotated-types>=0.6.0 (from 
+pydantic!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,!=2.1.0,<3.0.0,>=1.7.4->fastapi==0.115.0->-r requirements.txt (line 1))
+#9 6.750   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#9 8.960 Collecting pydantic-core==2.50.5 (from 
+pydantic!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,!=2.1.0,<3.0.0,>=1.7.4->fastapi==0.115.0->-r requirements.txt (line 1))
+#9 9.000   Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 
+kB)
+#9 9.064 Collecting typing-inspection>=0.4.4 (from 
+pydantic!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,!=2.1.0,<3.0.0,>=1.7.4->fastapi==0.115.0->-r requirements.txt (line 1))
+#9 9.104   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+#9 9.215 Collecting anyio<5,>=3.4.0 (from starlette<0.39.0,>=0.37.2->fastapi==0.115.0->-r requirements.txt (line 1))
+#9 9.253   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#9 9.387 Collecting idna>=2.8 (from anyio<5,>=3.4.0->starlette<0.39.0,>=0.37.2->fastapi==0.115.0->-r requirements.txt 
+(line 1))
+#9 9.425   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+#9 9.504 Downloading fastapi-0.115.0-py3-none-any.whl (94 kB)
+#9 9.552    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 94.6/94.6 kB 2.2 MB/s eta 0:00:00
+#9 9.592 Downloading uvicorn-0.30.0-py3-none-any.whl (62 kB)
+#9 9.614    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.4/62.4 kB 3.7 MB/s eta 0:00:00
+#9 9.655 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#9 9.704    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 126.2/126.2 kB 2.8 MB/s eta 0:00:00
+#9 9.745 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#9 9.793 Downloading httptools-0.9.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (499 
+kB)
+#9 9.958    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 499.1/499.1 kB 3.1 MB/s eta 0:00:00
+#9 9.998 Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+#9 10.13    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 494.9/494.9 kB 3.9 MB/s eta 0:00:00
+#9 10.17 Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+#9 10.56    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 5.7 MB/s eta 0:00:00
+#9 10.60 Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+#9 10.64 Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl 
+(828 kB)
+#9 10.74    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 828.0/828.0 kB 8.5 MB/s eta 0:00:00
+#9 10.78 Downloading starlette-0.38.6-py3-none-any.whl (71 kB)
+#9 10.79    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 71.5/71.5 kB 13.2 MB/s eta 0:00:00
+#9 10.82 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#9 10.83    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.6/45.6 kB 11.1 MB/s eta 0:00:00
+#9 10.87 Downloading uvloop-0.23.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl 
+(4.0 MB)
+#9 11.24    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.0/4.0 MB 10.7 MB/s eta 0:00:00
+#9 11.28 Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (458 kB)
+#9 11.31    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 458.4/458.4 kB 16.5 MB/s eta 0:00:00
+#9 11.35 Downloading websockets-17.4-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (226 
+kB)
+#9 11.37    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 226.0/226.0 kB 17.6 MB/s eta 0:00:00
+#9 11.41 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#9 11.44 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#9 11.45    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.5/134.5 kB 15.4 MB/s eta 0:00:00
+#9 11.49 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+#9 11.53 Downloading idna-3.20-py3-none-any.whl (69 kB)
+#9 11.54    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 69.6/69.6 kB 16.6 MB/s eta 0:00:00
+#9 11.84 Installing collected packages: websockets, uvloop, typing-extensions, pyyaml, python-dotenv, idna, httptools, 
+h11, click, annotated-types, uvicorn, typing-inspection, pydantic-core, anyio, watchfiles, starlette, pydantic, fastapi
+#9 13.87 Successfully installed annotated-types-0.8.0 anyio-4.16.0 click-8.5.1 fastapi-0.115.0 h11-0.16.0 
+httptools-0.9.0 idna-3.20 pydantic-2.14.4 pydantic-core-2.50.5 python-dotenv-1.2.4 pyyaml-6.0.4 starlette-0.38.6 
+typing-extensions-4.16.0 typing-inspection-0.4.5 uvicorn-0.30.0 uvloop-0.23.0 watchfiles-1.3.0 websockets-17.4
+#9 13.87 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the 
+system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#9 14.24 
+#9 14.24 [notice] A new release of pip is available: 24.0 -> 26.3
+#9 14.24 [notice] To update, run: pip install --upgrade pip
+#9 DONE 14.9s
+
+#10 [5/7] COPY 02-docker/develop/app.py .
+#10 DONE 0.1s
+
+#11 [6/7] RUN mkdir -p utils
+#11 DONE 0.3s
+
+#12 [7/7] COPY utils/mock_llm.py utils/
+#12 DONE 0.1s
+
+#13 exporting to image
+#13 exporting layers
+#13 exporting layers 4.0s done
+#13 exporting manifest sha256:cef56e9118d11fb9f09b77c860911fc83061a3be2908db8a9860953872a00959 0.0s done
+#13 exporting config sha256:9f1c48e936317e81e097a47cf0c9b067447540da3b4e1be010329cc4f487e49a 0.0s done
+#13 exporting attestation manifest sha256:ef191709c75afc6793ab3aee91f51abd4c8781c4544925bd25dae5853b34cce9 0.1s done
+#13 exporting manifest list sha256:a464a4c3bf0cc8471b4e5714086ab809aac3acbd005fabf7146cf242b6a13c25
+#13 exporting manifest list sha256:a464a4c3bf0cc8471b4e5714086ab809aac3acbd005fabf7146cf242b6a13c25 0.0s done
+#13 naming to docker.io/library/my-agent:develop done
+#13 unpacking to docker.io/library/my-agent:develop
+#13 unpacking to docker.io/library/my-agent:develop 18.8s done
+#13 DONE 23.0s

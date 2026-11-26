@@ -1,0 +1,247 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "MISSION_ANSWERS.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "DEPLOYMENT.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "BENCHMARK_REPORT.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "FINAL_STATUS.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Screenshot dashboard.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Screenshot running.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Screenshot test.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Screenshot grafana-dashboard.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Screenshot jaeger-slow-trace.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Screenshot jaeger-error-trace.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Screenshot prometheus-alert-firing.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "load_v2_c1.json workload",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "load_v2_c10.json workload",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "load_v2_c50.json workload",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "load_v2_c100.json workload",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Slow-rate workload 0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Slow-rate workload 0.03",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Slow-rate workload 0.1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "eval_v1.json complete dataset",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "eval_v2.json complete dataset",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "eval_v2_fixed.json complete dataset",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Fixed v2 gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON copy eval_v1.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON copy eval_v2.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON copy eval_v2_fixed.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON copy load_v2_c1.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON copy load_v2_c10.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON copy load_v2_c100.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON copy load_v2_c50.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON copy load_v2_slow_0.03.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON copy load_v2_slow_0.1.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON copy load_v2_slow_0.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSV copy scale_1_stats.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Locust requests 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSV copy scale_3_stats.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Locust requests 3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Scale replica count monitored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Production readiness full",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Cloud four self-tests",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Public repository",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Two simultaneous firing alerts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Log matches slow trace",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Log matches error trace",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Grader and dataset unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "No secrets/dependency folders tracked or unignored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Submission Markdown local links",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Dataset hash matches benchmark",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "No pending report placeholders",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "passed_count": 48,
+  "total": 48
+}

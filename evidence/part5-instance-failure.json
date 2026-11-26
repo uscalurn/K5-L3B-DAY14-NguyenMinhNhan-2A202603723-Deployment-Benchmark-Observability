@@ -1,0 +1,150 @@
+{
+  "session_id": "e01c2cb0-7e84-47a6-a2c2-d29d9a97489b",
+  "stopped_instance": "0156c5709b41",
+  "before": {
+    "session_id": "e01c2cb0-7e84-47a6-a2c2-d29d9a97489b",
+    "question": "What is Docker?",
+    "answer": "Container là cách đóng gói app để chạy ở mọi nơi. Build once, run anywhere!",
+    "turn": 2,
+    "served_by": "instance-858d99",
+    "storage": "redis"
+  },
+  "after": [
+    {
+      "session_id": "e01c2cb0-7e84-47a6-a2c2-d29d9a97489b",
+      "question": "Follow up 0",
+      "answer": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.",
+      "turn": 3,
+      "served_by": "instance-4362dd",
+      "storage": "redis"
+    },
+    {
+      "session_id": "e01c2cb0-7e84-47a6-a2c2-d29d9a97489b",
+      "question": "Follow up 1",
+      "answer": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+      "turn": 4,
+      "served_by": "instance-0927d7",
+      "storage": "redis"
+    },
+    {
+      "session_id": "e01c2cb0-7e84-47a6-a2c2-d29d9a97489b",
+      "question": "Follow up 2",
+      "answer": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+      "turn": 5,
+      "served_by": "instance-4362dd",
+      "storage": "redis"
+    },
+    {
+      "session_id": "e01c2cb0-7e84-47a6-a2c2-d29d9a97489b",
+      "question": "Follow up 3",
+      "answer": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+      "turn": 6,
+      "served_by": "instance-4362dd",
+      "storage": "redis"
+    },
+    {
+      "session_id": "e01c2cb0-7e84-47a6-a2c2-d29d9a97489b",
+      "question": "Follow up 4",
+      "answer": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.",
+      "turn": 7,
+      "served_by": "instance-0927d7",
+      "storage": "redis"
+    },
+    {
+      "session_id": "e01c2cb0-7e84-47a6-a2c2-d29d9a97489b",
+      "question": "Follow up 5",
+      "answer": "Agent đang hoạt động tốt! (mock response) Hỏi thêm câu hỏi đi nhé.",
+      "turn": 8,
+      "served_by": "instance-4362dd",
+      "storage": "redis"
+    }
+  ],
+  "history": {
+    "session_id": "e01c2cb0-7e84-47a6-a2c2-d29d9a97489b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is Docker?",
+        "timestamp": "2026-11-26T11:55:39.805885+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Container là cách đóng gói app để chạy ở mọi nơi. Build once, run anywhere!",
+        "timestamp": "2026-11-26T11:55:39.933477+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Follow up 0",
+        "timestamp": "2026-11-26T11:55:43.240007+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.",
+        "timestamp": "2026-11-26T11:55:43.354964+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Follow up 1",
+        "timestamp": "2026-11-26T11:55:43.360429+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+        "timestamp": "2026-11-26T11:55:43.488332+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Follow up 2",
+        "timestamp": "2026-11-26T11:55:44.494556+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+        "timestamp": "2026-11-26T11:55:44.641315+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Follow up 3",
+        "timestamp": "2026-11-26T11:55:44.646073+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+        "timestamp": "2026-11-26T11:55:44.787215+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Follow up 4",
+        "timestamp": "2026-11-26T11:55:44.791976+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.",
+        "timestamp": "2026-11-26T11:55:44.931769+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Follow up 5",
+        "timestamp": "2026-11-26T11:55:44.937206+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Agent đang hoạt động tốt! (mock response) Hỏi thêm câu hỏi đi nhé.",
+        "timestamp": "2026-11-26T11:55:45.078492+00:00"
+      }
+    ],
+    "count": 14
+  },
+  "health": {
+    "status": "ok",
+    "instance_id": "instance-4362dd",
+    "uptime_seconds": 7.7,
+    "storage": "redis",
+    "redis_connected": true
+  },
+  "ready": {
+    "ready": true,
+    "instance": "instance-0927d7"
+  },
+  "stopped_exit_code": 0
+}
